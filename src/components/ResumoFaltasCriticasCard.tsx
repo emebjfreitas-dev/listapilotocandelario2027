@@ -184,7 +184,7 @@ export const ResumoFaltasCriticasCard: React.FC<ResumoFaltasCriticasCardProps> =
 
   return (
     <>
-      <Card variant="glass" noPadding className="p-4 sm:p-5 space-y-4">
+      <Card variant="glass" noPadding className="p-3 sm:p-3 space-y-2">
         {/* Cabeçalho do Resumo de Faltas Críticas */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-2">
           <div className="space-y-0.5">
@@ -296,7 +296,7 @@ export const ResumoFaltasCriticasCard: React.FC<ResumoFaltasCriticasCardProps> =
                       setSelectedDetailItem(item);
                     }
                   }}
-                  className={`@container card-interactive group rounded-2xl p-4 cursor-pointer flex flex-col justify-between gap-2.5 h-full min-h-[118px] transition-colors ${cardTierColor}`}
+                  className={`@container card-interactive group rounded-2xl p-3 cursor-pointer flex flex-col justify-between gap-2.5 h-full min-h-[118px] transition-colors ${cardTierColor}`}
                 >
                   <div className="flex items-start justify-between gap-2.5 min-w-0">
                     <div className="flex items-center gap-3 min-w-0 flex-1">
@@ -491,7 +491,7 @@ export const ResumoFaltasCriticasCard: React.FC<ResumoFaltasCriticasCardProps> =
         }
       >
         {selectedDetailItem && (
-          <div className="space-y-4">
+          <div className="space-y-2">
             <div className="flex items-center gap-3">
               <StudentAvatar student={selectedDetailItem.student} size="lg" />
               <div className="min-w-0">
