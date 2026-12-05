@@ -94,3 +94,31 @@ if (typeof window !== 'undefined') {
     }
   }, { passive: true });
 }
+
+
+if (typeof window !== 'undefined') {
+  const showNetStatus = (online: boolean) => {
+    let pill = document.getElementById('lp-network-pill');
+    if (!pill) {
+      pill = document.createElement('div');
+      pill.id = 'lp-network-pill';
+      pill.style.cssText = 'position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9999;padding:6px 14px;border-radius:9999px;font-size:12px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,0.15);transition:opacity 0.25s ease;pointer-events:none;';
+      document.body.appendChild(pill);
+    }
+    if (!online) {
+      pill.textContent = 'Offline • Salvando localmente no aparelho';
+      pill.style.background = '#fef3c7';
+      pill.style.color = '#92400e';
+      pill.style.opacity = '1';
+    } else {
+      pill.textContent = 'Conectado • Sincronizando';
+      pill.style.background = '#dcfce7';
+      pill.style.color = '#166534';
+      pill.style.opacity = '1';
+      setTimeout(() => { if (pill) pill.style.opacity = '0'; }, 2500);
+    }
+  };
+  window.addEventListener('offline', () => showNetStatus(false));
+  window.addEventListener('online', () => showNetStatus(true));
+  if (!navigator.onLine) showNetStatus(false);
+}
