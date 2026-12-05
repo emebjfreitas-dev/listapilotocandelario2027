@@ -28,3 +28,18 @@ button, nav, [role="button"] {
 article, li {
   contain: layout style;
 }
+
+
+/* === IMPRESSAO OFICIAL A4 & POLIMENTO FINAL === */
+@media print {
+  nav, header, footer, button, .no-print, [role="navigation"] {
+    display: none !important;
+  }
+  body, main {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+}
