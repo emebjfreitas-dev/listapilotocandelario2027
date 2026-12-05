@@ -1356,7 +1356,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
                   </p>
                 )}
                 {parsedResult.invalidEntries.length > 0 && (
-                  <div className="max-h-28 overflow-y-auto space-y-0.5 font-mono bg-[var(--surface-base)] p-2.5 rounded-xl">
+                  <div className="max-h-28 overflow-y-auto pb-28 space-y-0.5 font-mono bg-[var(--surface-base)] p-2.5 rounded-xl">
                     {parsedResult.invalidEntries.map((inv, idx) => (
                       <div key={idx} className="text-[var(--status-absent-fg)] break-words">
                         Linha {inv.line}: &ldquo;{inv.raw}&rdquo; — {inv.reason}
@@ -1405,7 +1405,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
               </div>
             </div>
 
-            <div className="max-h-72 overflow-y-auto overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl">
+            <div className="max-h-72 overflow-y-auto pb-28 overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl">
               <table className="w-full min-w-[520px] text-left text-xs">
                 <thead className="sticky top-0 bg-[var(--surface-elevated)] text-[var(--text-primary)] font-bold z-10 shadow-2xs">
                   <tr>
@@ -1509,7 +1509,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
             </div>
           </div>
 
-          <div className="max-h-96 overflow-y-auto overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl">
+          <div className="max-h-96 overflow-y-auto pb-28 overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl">
             <table className="w-full min-w-[540px] text-left text-xs">
               <thead className="sticky top-0 bg-[var(--surface-elevated)] text-[var(--text-primary)] font-bold z-10 shadow-2xs">
                 <tr>
@@ -1607,7 +1607,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
             </p>
           </div>
 
-          <div className="max-h-96 overflow-x-auto overflow-y-auto bg-[var(--surface-sunken)] rounded-2xl">
+          <div className="max-h-96 overflow-x-auto overflow-y-auto pb-28 bg-[var(--surface-sunken)] rounded-2xl">
             <table className="w-full min-w-[600px] text-left text-xs">
               <thead className="sticky top-0 bg-[var(--surface-elevated)] text-[var(--text-primary)] font-bold z-10 shadow-2xs">
                 <tr>
