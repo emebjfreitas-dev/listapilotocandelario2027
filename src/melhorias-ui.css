@@ -15,7 +15,7 @@
   button,[role="button"]{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
   button:not(:disabled),[role="button"]{cursor:pointer}
   button:disabled{cursor:not-allowed}
-  [role="dialog"],dialog{max-width:96vw;max-height:94dvh;overscroll-behavior:contain}
+  [role="dialog"],dialog{overscroll-behavior:contain}
 }
 
 /* Foco visível só no teclado, em botões e links */
