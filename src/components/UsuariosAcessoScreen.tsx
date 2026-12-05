@@ -1705,7 +1705,7 @@ export const UsuariosAcessoScreen: React.FC<UsuariosAcessoScreenProps> = ({
     missingPhotosCount > 0 || missingPdfsCount > 0 || vacantTurmasCount > 0;
 
   return (
-    <div className="flex flex-col w-full min-w-0 max-w-[1600px] mx-auto space-y-4 pb-20 animate-gentle-fade text-[var(--text-primary)] overflow-x-clip">
+    <div className="flex flex-col w-full min-w-0 max-w-[1600px] mx-auto space-y-2.5 pb-20 animate-gentle-fade text-[var(--text-primary)] overflow-x-clip">
       {feedbackMsg && (
         <div
           role="status"
@@ -1738,7 +1738,7 @@ export const UsuariosAcessoScreen: React.FC<UsuariosAcessoScreenProps> = ({
       {moduleScope === 'diagnostico' && !isDeployHelpCardDismissed && (
         <section
           aria-label="Aviso de autorização Google Workspace pós-deploy"
-          className="relative overflow-hidden rounded-3xl glass-surface-strong p-4 sm:p-5 transition-all animate-apple-pop"
+          className="relative overflow-hidden rounded-3xl glass-surface-strong p-4 sm:p-3.5 transition-all animate-apple-pop"
         >
           <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="flex items-start gap-3.5 min-w-0 flex-1">
@@ -1842,7 +1842,7 @@ export const UsuariosAcessoScreen: React.FC<UsuariosAcessoScreenProps> = ({
       )}
 
       {/* 1. CABEÇALHO DO MÓDULO ADMINISTRATIVO DESMEMBRADO */}
-      <section className="glass-surface-strong rounded-3xl px-4 py-4 sm:px-6 sm:py-5 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl px-4 py-4 sm:px-6 sm:py-5 space-y-2.5 min-w-0">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 min-w-0">
           <div className="space-y-1 min-w-0">
             <h1 className="font-display text-xl sm:text-2xl font-bold tracking-tight text-[var(--text-primary)] break-words">
@@ -2400,7 +2400,7 @@ export const UsuariosAcessoScreen: React.FC<UsuariosAcessoScreenProps> = ({
 
       {/* PILAR 3: IMPORTAÇÕES ESCOLARES */}
       {activeSection === 'uploads' && (
-        <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+        <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
             {uploadTools.map((tool) => {
               const isActive = activeUploadTool === tool.id;
@@ -2515,8 +2515,8 @@ export const UsuariosAcessoScreen: React.FC<UsuariosAcessoScreenProps> = ({
 
       {/* PILAR 4: SEGURANÇA & LGPD */}
       {activeSection === 'seguranca' && activeSubTab === 'seguranca_lgpd' && (
-        <div className="space-y-4">
-          <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+        <div className="space-y-2.5">
+          <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
               <div className="space-y-1">
                 <h2 className="font-display text-base sm:text-lg font-bold text-[var(--text-primary)]">

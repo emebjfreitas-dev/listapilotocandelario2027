@@ -111,7 +111,7 @@ export const GoogleCloudConfigSection: React.FC<GoogleCloudConfigSectionProps> =
   return (
     <div className="space-y-5 animate-fade-in">
       {/* Cabeçalho da Seção */}
-      <section className="glass-surface-strong rounded-3xl p-5 sm:p-6 space-y-5">
+      <section className="glass-surface-strong rounded-3xl p-3.5 sm:p-3.5 space-y-5">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex items-center gap-3.5">
             <div className="w-12 h-12 rounded-2xl bg-[var(--action-primary)] text-[var(--text-on-primary)] flex items-center justify-center shrink-0">
@@ -262,7 +262,7 @@ export const GoogleCloudConfigSection: React.FC<GoogleCloudConfigSectionProps> =
         </div>
 
         {/* Ações de Re-autenticação e Teste */}
-        <div className="p-5 rounded-2xl bg-[var(--surface-sunken)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="p-3.5 rounded-2xl bg-[var(--surface-sunken)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="space-y-1">
             <h3 className="font-display text-sm font-bold text-[var(--text-primary)] flex items-center gap-2">
               <KeyRound className="w-4 h-4 text-[var(--action-primary)]" />

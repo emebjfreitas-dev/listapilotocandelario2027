@@ -671,9 +671,9 @@ export const RegistroFrequenciaMensalScreen: React.FC<RegistroFrequenciaMensalSc
       instantSyncStatus === 'syncing');
 
   return (
-    <div className="w-full max-w-[1320px] mx-auto flex flex-col min-w-0 space-y-3 sm:space-y-4 pb-20 animate-gentle-fade">
+    <div className="w-full max-w-[1320px] mx-auto flex flex-col min-w-0 space-y-3 sm:space-y-2.5 pb-20 animate-gentle-fade">
       {/* Painel Principal Compacto e Proporcional */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-3 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-3 min-w-0">
         {/* Linha 1: Título + Contexto Unificado + Ações */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-2.5 min-w-0">
           <div className="space-y-1 min-w-0 flex-1">
@@ -1329,7 +1329,7 @@ export const RegistroFrequenciaMensalScreen: React.FC<RegistroFrequenciaMensalSc
                 return (
                   <div
                     key={student.id}
-                    className={`rounded-3xl p-4 sm:p-5 space-y-3.5 transition-all duration-200 min-w-0 ${
+                    className={`rounded-3xl p-4 sm:p-3.5 space-y-3.5 transition-all duration-200 min-w-0 ${
                       isJustSaved
                         ? 'bg-[var(--feedback-success-bg)] shadow-[var(--shadow-card)] text-[var(--text-primary)]'
                         : isSavingThis

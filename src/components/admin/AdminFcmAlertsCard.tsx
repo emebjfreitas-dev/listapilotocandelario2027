@@ -45,9 +45,9 @@ export const AdminFcmAlertsCard: React.FC<AdminFcmAlertsCardProps> = ({
   const pendingClassesCount = classes.filter((c) => c.isPending).length;
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-2.5">
       {/* Controle da Janela de Lançamento */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-3">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-3">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-start sm:items-center gap-3 min-w-0">
             <div
@@ -98,7 +98,7 @@ export const AdminFcmAlertsCard: React.FC<AdminFcmAlertsCardProps> = ({
       </section>
 
       {/* Central Firebase Cloud Messaging (FCM) */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div className="space-y-1">
             <div className="flex items-center gap-2 flex-wrap">

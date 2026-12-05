@@ -107,7 +107,7 @@ export const AdminUserAssignModal: React.FC<AdminUserAssignModalProps> = ({
   return (
     <ModalPortal onClose={onClose}>
       <div
-        className="fixed inset-0 z-[var(--z-modal)] bg-slate-950/40 backdrop-blur-xs flex items-end sm:items-center justify-center p-3 sm:p-5 overflow-hidden animate-backdrop-in"
+        className="fixed inset-0 z-[var(--z-modal)] bg-slate-950/40 backdrop-blur-xs flex items-end sm:items-center justify-center p-3 sm:p-3.5 overflow-hidden animate-backdrop-in"
         onClick={onClose}
         role="dialog"
         aria-modal="true"
@@ -116,7 +116,7 @@ export const AdminUserAssignModal: React.FC<AdminUserAssignModalProps> = ({
           onClick={(e) => e.stopPropagation()}
           className="modal-shell animate-apple-pop rounded-3xl w-full max-w-lg max-h-[86dvh] flex flex-col overflow-hidden min-w-0"
         >
-        <div className="modal-header-surface p-4 sm:p-5 flex items-start justify-between gap-3 min-w-0">
+        <div className="modal-header-surface p-4 sm:p-3.5 flex items-start justify-between gap-3 min-w-0">
           <div className="min-w-0 flex-1">
             <h2 className="font-display text-base font-bold text-[var(--text-primary)] break-words leading-snug">
               {user.name}
@@ -133,7 +133,7 @@ export const AdminUserAssignModal: React.FC<AdminUserAssignModalProps> = ({
           </button>
         </div>
 
-        <div className="p-4 sm:p-5 flex-1 min-h-0 modal-scroll-body space-y-4 min-w-0">
+        <div className="p-4 sm:p-3.5 flex-1 min-h-0 modal-scroll-body space-y-2.5 min-w-0">
           <div className="flex flex-wrap items-center justify-between gap-3 p-3 rounded-2xl bg-[var(--surface-sunken)]">
             <div className="flex items-center gap-2">
               <span

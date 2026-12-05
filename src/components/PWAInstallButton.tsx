@@ -70,7 +70,7 @@ export const PWAInstallButton: React.FC<{ variant?: 'header' | 'menu' }> = ({ va
                   role="dialog"
                   aria-modal="true"
                   aria-label="Instalar no iPhone ou iPad"
-                  className="w-full max-w-sm modal-shell p-5 space-y-4 animate-apple-pop"
+                  className="w-full max-w-sm modal-shell p-3.5 space-y-2.5 animate-apple-pop"
                   onClick={(e) => e.stopPropagation()}
                 >
                   <div className="flex items-center justify-between pb-1">
@@ -166,7 +166,7 @@ export const PWAInstallButton: React.FC<{ variant?: 'header' | 'menu' }> = ({ va
                 role="dialog"
                 aria-modal="true"
                 aria-label="Instalar no iPhone ou iPad"
-                className="w-full max-w-sm modal-shell p-5 space-y-4 text-left animate-apple-pop"
+                className="w-full max-w-sm modal-shell p-3.5 space-y-2.5 text-left animate-apple-pop"
                 onClick={(e) => e.stopPropagation()}
               >
                 <div className="flex items-center justify-between pb-1">

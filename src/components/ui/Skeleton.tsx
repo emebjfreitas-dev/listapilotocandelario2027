@@ -29,7 +29,7 @@ export const SkeletonCard: React.FC<{ lines?: number; className?: string }> = ({
 }) => (
   <div
     aria-hidden="true"
-    className={`rounded-[var(--radius-card)] bg-[var(--surface-base)] shadow-[var(--shadow-card)] p-4 sm:p-5 space-y-3 ${className}`}
+    className={`rounded-[var(--radius-card)] bg-[var(--surface-base)] shadow-[var(--shadow-card)] p-4 sm:p-3.5 space-y-3 ${className}`}
   >
     <Skeleton className="h-5 w-2/5" />
     {Array.from({ length: lines }).map((_, idx) => (

@@ -35,7 +35,7 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
         ref={ref}
         className={`rounded-[var(--radius-card)] min-w-0 ${CARD_VARIANT_CLASSES[variant]} ${
           interactive ? 'card-interactive cursor-pointer' : ''
-        } ${containerQuery ? '@container' : ''} ${noPadding ? '' : 'p-4 sm:p-5'} ${className}`}
+        } ${containerQuery ? '@container' : ''} ${noPadding ? '' : 'p-4 sm:p-3.5'} ${className}`}
         {...rest}
       >
         {children}

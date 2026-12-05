@@ -673,7 +673,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
 
   if (!isStrictAdmin) {
     return (
-      <div className="max-w-lg mx-auto my-12 p-8 glass-surface-strong rounded-3xl text-center space-y-4">
+      <div className="max-w-lg mx-auto my-12 p-8 glass-surface-strong rounded-3xl text-center space-y-2.5">
         <div className="w-14 h-14 rounded-2xl bg-[var(--feedback-danger-bg)] text-[var(--feedback-danger-fg)] flex items-center justify-center mx-auto">
           <Lock className="w-7 h-7" />
         </div>
@@ -698,8 +698,8 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
     <div
       className={
         embedded
-          ? 'w-full min-w-0 space-y-4 text-[var(--text-primary)] animate-gentle-fade'
-          : 'w-full min-w-0 max-w-[1600px] mx-auto space-y-4 pb-20 text-[var(--text-primary)] animate-gentle-fade'
+          ? 'w-full min-w-0 space-y-2.5 text-[var(--text-primary)] animate-gentle-fade'
+          : 'w-full min-w-0 max-w-[1600px] mx-auto space-y-2.5 pb-20 text-[var(--text-primary)] animate-gentle-fade'
       }
     >
       {feedback && (
@@ -731,7 +731,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
       )}
 
       {/* Cabeçalho Administrativo */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-6 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5 min-w-0">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
           <div className="space-y-1 min-w-0 flex-1">
             {!embedded && (
@@ -1014,7 +1014,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
         </div>
 
         {/* Painel Completude Cadastral SED */}
-        <div className="p-4 sm:p-5 rounded-3xl bg-[var(--surface-sunken)] space-y-4">
+        <div className="p-4 sm:p-3.5 rounded-3xl bg-[var(--surface-sunken)] space-y-2.5">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
             <div className="space-y-1 min-w-0">
               <div className="flex flex-wrap items-center gap-2">
@@ -1108,7 +1108,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
         </div>
 
         {/* Painel de Comparação de Timestamps e Frescor de Cache */}
-        <div className="p-4 sm:p-5 rounded-3xl bg-[var(--surface-elevated)] text-[var(--text-primary)] space-y-3.5 shadow-sm">
+        <div className="p-4 sm:p-3.5 rounded-3xl bg-[var(--surface-elevated)] text-[var(--text-primary)] space-y-3.5 shadow-sm">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-xl bg-[var(--feedback-info-bg)] text-[var(--feedback-info-fg)] flex items-center justify-center shrink-0">
@@ -1196,7 +1196,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
       </section>
 
       {/* Filtros e Lista de Apontamentos */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         {/* Categorias */}
         <div className="flex flex-wrap items-center gap-1.5 pb-1 min-w-0">
           {categoryCards.map((cat) => {
@@ -1293,8 +1293,8 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
         </div>
 
         {categoryFilter === 'sync_queue' ? (
-          <div className="space-y-4">
-            <div className="p-5 rounded-2xl bg-[var(--surface-sunken)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="space-y-2.5">
+            <div className="p-3.5 rounded-2xl bg-[var(--surface-sunken)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div className="space-y-1">
                 <span className="text-xs font-semibold text-[var(--text-muted)]">
                   SyncQueueManager &amp; Fila Offline Local

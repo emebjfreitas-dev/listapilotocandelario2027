@@ -680,12 +680,12 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
     <div
       className={
         embedded
-          ? 'w-full min-w-0 space-y-4 text-[var(--text-primary)] animate-gentle-fade'
-          : 'flex flex-col min-h-[calc(100dvh-9.5rem)] max-w-7xl mx-auto w-full min-w-0 space-y-4 pb-20 text-[var(--text-primary)] animate-gentle-fade'
+          ? 'w-full min-w-0 space-y-2.5 text-[var(--text-primary)] animate-gentle-fade'
+          : 'flex flex-col min-h-[calc(100dvh-9.5rem)] max-w-7xl mx-auto w-full min-w-0 space-y-2.5 pb-20 text-[var(--text-primary)] animate-gentle-fade'
       }
     >
       {/* 1. CABEÇALHO UNIFICADO + BARRA DE PROGRESSO DINÂMICA 200 DIAS */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-6 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5 min-w-0">
         {!embedded && (
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-muted)] font-medium">
             <button
@@ -988,7 +988,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
       {activeTab === 'calendario' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start animate-fade-in text-[var(--text-primary)]">
           {/* Coluna Esquerda: Navegador Dinâmico de Meses & Metas SME */}
-          <section className="lg:col-span-4 glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-3">
+          <section className="lg:col-span-4 glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-3">
             <div className="flex items-center justify-between">
               <h3 className="font-display text-sm font-bold text-[var(--text-primary)]">Distribuição por Mês</h3>
               <span className="text-xs font-medium tabular-nums text-[var(--text-muted)]">
@@ -1069,7 +1069,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
           </section>
 
           {/* Coluna Direita: Grade Mensal Clicável e Dinâmica */}
-          <section className="lg:col-span-8 glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-3.5">
+          <section className="lg:col-span-8 glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-3.5">
             {/* Barra do Mês + Modo de Clique */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="flex items-center gap-2">
@@ -1250,8 +1250,8 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
       {/* ABA 2: EDITOR EM LOTE (SINCRONIZADO 2 VIAS COM O PLANEJADOR VISUAL)   */}
       {/* ===================================================================== */}
       {activeTab === 'editor' && (
-        <div className="space-y-4 animate-fade-in">
-          <section className="glass-surface-strong p-4 sm:p-5 rounded-3xl space-y-3">
+        <div className="space-y-2.5 animate-fade-in">
+          <section className="glass-surface-strong p-4 sm:p-3.5 rounded-3xl space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <h3 className="font-display text-sm font-bold text-[var(--text-primary)]">
@@ -1369,7 +1369,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
           </section>
 
           {/* Pré-visualização Cronológica */}
-          <section className="glass-surface-strong p-4 sm:p-5 rounded-3xl space-y-3">
+          <section className="glass-surface-strong p-4 sm:p-3.5 rounded-3xl space-y-3">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div>
                 <h3 className="font-display text-sm font-bold text-[var(--text-primary)]">
@@ -1457,7 +1457,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
       {/* ABA 3: FERIADOS & RECESSOS                                            */}
       {/* ===================================================================== */}
       {activeTab === 'feriados' && (
-        <section className="glass-surface-strong p-4 sm:p-5 rounded-3xl space-y-3.5 animate-fade-in">
+        <section className="glass-surface-strong p-4 sm:p-3.5 rounded-3xl space-y-3.5 animate-fade-in">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <h3 className="font-display text-sm font-bold text-[var(--text-primary)]">
@@ -1597,7 +1597,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
       {/* ABA 4: AUDITORIA                                                      */}
       {/* ===================================================================== */}
       {activeTab === 'auditoria' && (
-        <section className="glass-surface-strong p-4 sm:p-5 rounded-3xl space-y-3 animate-fade-in">
+        <section className="glass-surface-strong p-4 sm:p-3.5 rounded-3xl space-y-3 animate-fade-in">
           <div>
             <h3 className="font-display text-sm font-bold text-[var(--text-primary)]">
               Histórico de Auditoria ({auditLogs.length} registros)
@@ -1670,7 +1670,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
         <ModalPortal onClose={() => !isSaving && setIsConfirmModalOpen(false)}>
           <div
             onClick={() => !isSaving && setIsConfirmModalOpen(false)}
-            className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-5 bg-slate-950/40 backdrop-blur-xs overflow-hidden animate-backdrop-in"
+            className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-3.5 bg-slate-950/40 backdrop-blur-xs overflow-hidden animate-backdrop-in"
           >
             <div
               role="dialog"
@@ -1679,7 +1679,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
               onClick={(e) => e.stopPropagation()}
               className="modal-shell rounded-3xl max-w-md w-full overflow-hidden max-h-[88dvh] flex flex-col animate-apple-pop"
             >
-              <div className="modal-header-surface p-5 flex items-center justify-between gap-3">
+              <div className="modal-header-surface p-3.5 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3 min-w-0">
                   <div className="w-10 h-10 rounded-2xl bg-[var(--feedback-success-bg)] text-[var(--feedback-success-fg)] flex items-center justify-center shrink-0">
                     <CheckCircle2 className="w-5 h-5" />
@@ -1702,7 +1702,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
                 </button>
               </div>
 
-              <div className="p-5 space-y-3 text-xs text-[var(--text-secondary)] leading-relaxed">
+              <div className="p-3.5 space-y-3 text-xs text-[var(--text-secondary)] leading-relaxed">
                 <div className="p-3.5 rounded-2xl bg-[var(--surface-sunken)] space-y-1.5">
                   <p className="font-bold text-[var(--text-primary)]">
                     Homologação oficial de 200 dias letivos:
@@ -1746,7 +1746,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
         <ModalPortal onClose={() => setIsHolidayModalOpen(false)}>
           <div
             onClick={() => setIsHolidayModalOpen(false)}
-            className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-5 bg-slate-950/40 backdrop-blur-xs overflow-hidden animate-backdrop-in"
+            className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-3.5 bg-slate-950/40 backdrop-blur-xs overflow-hidden animate-backdrop-in"
           >
             <form
               role="dialog"
@@ -1756,7 +1756,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
               onSubmit={handleSaveHoliday}
               className="modal-shell rounded-3xl max-w-md w-full overflow-hidden max-h-[88dvh] modal-scroll-body animate-apple-pop"
             >
-              <div className="modal-header-surface p-4 sm:p-5 flex items-center justify-between">
+              <div className="modal-header-surface p-4 sm:p-3.5 flex items-center justify-between">
                 <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
                   {editingHoliday ? 'Editar Feriado / Recesso' : 'Novo Feriado / Recesso'}
                 </h3>
@@ -1769,7 +1769,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
                 </button>
               </div>
 
-              <div className="p-4 sm:p-5 space-y-3.5 text-xs">
+              <div className="p-4 sm:p-3.5 space-y-3.5 text-xs">
                 <div>
                   <label className="block font-bold text-[var(--text-primary)] mb-1">
                     Data (DD/MM/AAAA)

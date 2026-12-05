@@ -181,7 +181,7 @@ export const LembretePrazoFrequenciaCard: React.FC<LembretePrazoFrequenciaCardPr
   return (
     <aside
       aria-label="Lembrete Oficial de Prazo de Fechamento da Frequência"
-      className={`rounded-3xl p-4 sm:p-5 transition-all duration-200 space-y-2.5 animate-gentle-fade ${bgClass}`}
+      className={`rounded-3xl p-4 sm:p-3.5 transition-all duration-200 space-y-2.5 animate-gentle-fade ${bgClass}`}
     >
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         {/* Left Side: Icon + Message */}

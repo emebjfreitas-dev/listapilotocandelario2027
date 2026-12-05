@@ -604,7 +604,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
               {/* Grade da Aba */}
               <div className="flex-1 min-h-0 overflow-auto px-5 pb-5">
                 {sheetError ? (
-                  <div className="p-6 rounded-2xl bg-[var(--feedback-danger-bg)] text-[var(--feedback-danger-fg)] space-y-3">
+                  <div className="p-3.5 rounded-2xl bg-[var(--feedback-danger-bg)] text-[var(--feedback-danger-fg)] space-y-3">
                     <div className="flex items-start gap-2.5">
                       <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
                       <div className="space-y-1">
@@ -630,7 +630,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
                     <span>Carregando dados da aba "{selectedTab}"...</span>
                   </div>
                 ) : !tabPreview || tabPreview.headers.length === 0 ? (
-                  <div className="h-64 rounded-2xl bg-[var(--surface-sunken)] flex flex-col items-center justify-center gap-2 text-center p-6">
+                  <div className="h-64 rounded-2xl bg-[var(--surface-sunken)] flex flex-col items-center justify-center gap-2 text-center p-3.5">
                     <Table className="w-7 h-7 text-[var(--text-muted)]" />
                     <p className="font-display text-sm font-bold text-[var(--text-primary)]">
                       A aba "{selectedTab}" está vazia no momento
@@ -802,7 +802,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
                 {/* Coluna Esquerda: Lista de Pastas e Arquivos */}
                 <div className="lg:col-span-6 overflow-y-auto rounded-2xl bg-[var(--surface-sunken)] p-2.5 space-y-1.5 min-h-[220px]">
                   {driveError ? (
-                    <div className="p-5 rounded-2xl bg-[var(--surface-elevated)] text-[var(--feedback-danger-fg)] space-y-3">
+                    <div className="p-3.5 rounded-2xl bg-[var(--surface-elevated)] text-[var(--feedback-danger-fg)] space-y-3">
                       <div className="flex items-start gap-2.5">
                         <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
                         <div className="space-y-1">
@@ -828,7 +828,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
                       <span>Listando pastas e arquivos...</span>
                     </div>
                   ) : driveItems.length === 0 ? (
-                    <div className="h-56 flex flex-col items-center justify-center gap-2 text-center p-6">
+                    <div className="h-56 flex flex-col items-center justify-center gap-2 text-center p-3.5">
                       <FolderOpen className="w-7 h-7 text-[var(--text-muted)]" />
                       <p className="font-display text-sm font-bold text-[var(--text-primary)]">
                         Nenhum arquivo encontrado nesta pasta
@@ -899,7 +899,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
                 {/* Coluna Direita: Visualizador Direto no App */}
                 <div className="lg:col-span-6 overflow-y-auto rounded-2xl bg-[var(--surface-sunken)] p-4 flex flex-col min-h-[240px]">
                   {!selectedFile ? (
-                    <div className="flex-1 flex flex-col items-center justify-center text-center gap-2 p-6">
+                    <div className="flex-1 flex flex-col items-center justify-center text-center gap-2 p-3.5">
                       <FileText className="w-8 h-8 text-[var(--text-muted)]" />
                       <p className="font-display text-sm font-bold text-[var(--text-primary)]">
                         Selecione um arquivo para abrir no app
@@ -983,7 +983,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
                               />
                             </div>
                           ) : (
-                            <div className="flex-1 flex flex-col items-center justify-center text-center gap-3 p-6">
+                            <div className="flex-1 flex flex-col items-center justify-center text-center gap-3 p-3.5">
                               <File className="w-8 h-8 text-[var(--text-muted)]" />
                               <p className="text-xs text-[var(--text-muted)]">
                                 Pré-visualização direta indisponível para o formato ({filePreview.mimeType}). Use o botão Baixar acima.

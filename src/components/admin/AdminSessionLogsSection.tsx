@@ -31,7 +31,7 @@ export const AdminSessionLogsSection: React.FC<AdminSessionLogsSectionProps> = (
   onClearLogs,
 }) => {
   return (
-    <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+    <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <h2 className="font-display text-base sm:text-lg font-bold text-[var(--text-primary)]">

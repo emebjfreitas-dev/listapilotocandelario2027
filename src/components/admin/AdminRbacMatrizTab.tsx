@@ -105,8 +105,8 @@ export const AdminRbacMatrizTab: React.FC<AdminRbacMatrizTabProps> = ({
   };
 
   return (
-    <div className="space-y-4">
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+    <div className="space-y-2.5">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h2 className="font-display text-base sm:text-lg font-bold text-[var(--text-primary)]">
@@ -189,7 +189,7 @@ export const AdminRbacMatrizTab: React.FC<AdminRbacMatrizTabProps> = ({
         </div>
       </section>
 
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div>
           <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
             Permissões por Módulo

@@ -373,7 +373,7 @@ export const ImportarDadosCadastraisScreen: React.FC<ImportarDadosCadastraisScre
 
   if (!isStrictAdmin) {
     return (
-      <div className="rounded-2xl bg-[var(--feedback-danger-bg)] p-6 flex items-center gap-3 text-[var(--feedback-danger-fg)]">
+      <div className="rounded-2xl bg-[var(--feedback-danger-bg)] p-3.5 flex items-center gap-3 text-[var(--feedback-danger-fg)]">
         <Lock className="w-5 h-5 shrink-0" />
         <p className="text-xs sm:text-sm font-semibold">
           Apenas a Equipe Administrativa possui permissão para importar dados cadastrais da SED.
@@ -383,7 +383,7 @@ export const ImportarDadosCadastraisScreen: React.FC<ImportarDadosCadastraisScre
   }
 
   return (
-    <div className="space-y-4 text-[var(--text-primary)]">
+    <div className="space-y-2.5 text-[var(--text-primary)]">
       {!embedded && (
         <div className="flex items-center justify-between gap-3">
           <button
@@ -398,7 +398,7 @@ export const ImportarDadosCadastraisScreen: React.FC<ImportarDadosCadastraisScre
       )}
 
       {/* Cabeçalho e Ações Rápidas */}
-      <div className="rounded-2xl bg-[var(--surface-sunken)] p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+      <div className="rounded-2xl bg-[var(--surface-sunken)] p-4 sm:p-3.5 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div className="space-y-1 min-w-0">
           <div className="flex items-center gap-2">
             <FileSpreadsheet className="w-5 h-5 text-[var(--action-primary)] shrink-0" />
@@ -489,7 +489,7 @@ export const ImportarDadosCadastraisScreen: React.FC<ImportarDadosCadastraisScre
           if (e.dataTransfer.files) void handleFilesSelected(e.dataTransfer.files);
         }}
         onClick={() => fileInputRef.current?.click()}
-        className={`rounded-2xl p-6 text-center cursor-pointer transition-all ${
+        className={`rounded-2xl p-3.5 text-center cursor-pointer transition-all ${
           isDragging
             ? 'bg-[var(--action-primary-soft)] shadow-[var(--shadow-elevated)] scale-[1.01]'
             : 'bg-[var(--surface-sunken)] hover:bg-[var(--surface-elevated)] shadow-[var(--shadow-card)]'
@@ -559,7 +559,7 @@ export const ImportarDadosCadastraisScreen: React.FC<ImportarDadosCadastraisScre
 
       {/* Prévia da Integração */}
       {mergePreview && (
-        <div className="space-y-4 animate-gentle-fade">
+        <div className="space-y-2.5 animate-gentle-fade">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
             <div className="p-3.5 rounded-2xl bg-[var(--surface-elevated)] shadow-[var(--shadow-card)]">
               <span className="text-xs font-medium text-[var(--text-muted)] block">Vínculos por RA / Nome</span>
@@ -743,7 +743,7 @@ export const ImportarDadosCadastraisScreen: React.FC<ImportarDadosCadastraisScre
               )}
             </div>
           ) : (
-            <div className="rounded-2xl bg-[var(--surface-elevated)] p-5 text-center text-xs text-[var(--text-muted)] flex flex-col items-center gap-1.5 shadow-[var(--shadow-card)]">
+            <div className="rounded-2xl bg-[var(--surface-elevated)] p-3.5 text-center text-xs text-[var(--text-muted)] flex flex-col items-center gap-1.5 shadow-[var(--shadow-card)]">
               <Users className="w-5 h-5 text-[var(--feedback-success-fg)]" />
               <span>
                 Todos os registros vinculados já estão atualizados com os dados importados.

@@ -416,7 +416,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
       : null;
 
   return (
-    <div className="relative min-h-[100dvh] w-full flex items-center justify-center p-4 sm:p-6 overflow-hidden select-none font-sans bg-[var(--surface-canvas)]">
+    <div className="relative min-h-[100dvh] w-full flex items-center justify-center p-4 sm:p-3.5 overflow-hidden select-none font-sans bg-[var(--surface-canvas)]">
       {/* Galeria alternada com dissolução esmaecida contínua */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-slate-900">
         {safePrevIndex !== null && (

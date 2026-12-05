@@ -2509,7 +2509,7 @@ export default function App() {
     return (
       <SafeAreaView
         edges={['top', 'bottom']}
-        className="min-h-[100dvh] w-full bg-transparent flex flex-col items-center justify-center p-6 text-[var(--text-primary)] font-sans"
+        className="min-h-[100dvh] w-full bg-transparent flex flex-col items-center justify-center p-3.5 text-[var(--text-primary)] font-sans"
       >
         <div className="glass-surface rounded-3xl px-8 py-7 flex flex-col items-center gap-3.5">
           <Loader2 className="w-9 h-9 text-[var(--action-primary)] animate-spin" aria-hidden="true" />
@@ -2659,7 +2659,7 @@ export default function App() {
         />
         {/* Banner de Aviso de Menor Privilégio e Segurança LGPD */}
         {securityBlockNotice && (
-          <div className="mb-5 w-full min-w-0 p-4 sm:p-5 rounded-3xl glass-surface-strong text-[var(--text-primary)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3.5 animate-gentle-fade">
+          <div className="mb-5 w-full min-w-0 p-4 sm:p-3.5 rounded-3xl glass-surface-strong text-[var(--text-primary)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3.5 animate-gentle-fade">
             <div className="flex items-start gap-3 min-w-0 flex-1 w-full">
               <div className="w-9 h-9 rounded-2xl bg-[var(--feedback-warning-bg)] text-[var(--feedback-warning-fg)] flex items-center justify-center shrink-0 mt-0.5">
                 <ShieldCheck className="w-5 h-5" aria-hidden="true" />
@@ -2692,7 +2692,7 @@ export default function App() {
         {/* Banner Único de Recuperação (exibido somente se houver falha real ou sessão vazia após sincronismo) */}
         {(workspaceSyncError ||
           (!isWorkspaceSyncing && totalLoadedStudentsCount === 0 && !workspaceSyncError)) && (
-          <div className="mb-5 w-full min-w-0 p-4 sm:p-5 rounded-3xl bg-[var(--feedback-warning-bg)] text-[var(--text-primary)] flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-[var(--shadow-card)] animate-gentle-fade">
+          <div className="mb-5 w-full min-w-0 p-4 sm:p-3.5 rounded-3xl bg-[var(--feedback-warning-bg)] text-[var(--text-primary)] flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-[var(--shadow-card)] animate-gentle-fade">
             <div className="flex items-start gap-3 min-w-0 flex-1">
               <div className="w-9 h-9 rounded-2xl bg-[var(--surface-base)] text-[var(--feedback-warning-fg)] flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
                 <AlertTriangle className="w-5 h-5" aria-hidden="true" />
@@ -2759,7 +2759,7 @@ export default function App() {
         <LazyErrorBoundary resetKey={currentScreen}>
         <Suspense
           fallback={
-            <div className="w-full py-6 space-y-4">
+            <div className="w-full py-6 space-y-2.5">
               <SkeletonCard lines={2} />
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <SkeletonCard lines={3} />

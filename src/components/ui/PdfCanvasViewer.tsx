@@ -370,7 +370,7 @@ export const PdfCanvasViewer: React.FC<PdfCanvasViewerProps> = ({
       {/* Área de Páginas Renderizadas */}
       <div className="relative flex-1 overflow-auto p-3 sm:p-4">
         {errorMsg ? (
-          <div className="h-full flex flex-col items-center justify-center text-center p-6 space-y-3 max-w-md mx-auto">
+          <div className="h-full flex flex-col items-center justify-center text-center p-3.5 space-y-3 max-w-md mx-auto">
             <div className="w-12 h-12 rounded-2xl bg-[var(--feedback-danger-bg)] text-[var(--feedback-danger-fg)] flex items-center justify-center">
               <AlertCircle className="w-6 h-6" strokeWidth={2} />
             </div>

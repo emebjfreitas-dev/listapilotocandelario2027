@@ -37,7 +37,7 @@ export const AnotacoesModal: React.FC<AnotacoesModalProps> = ({
     <ModalPortal onClose={onClose}>
       <div
         onClick={onClose}
-        className="fixed inset-0 z-[var(--z-modal)] overflow-hidden flex items-center justify-center p-3 sm:p-5 bg-slate-950/45 backdrop-blur-xs animate-backdrop-in"
+        className="fixed inset-0 z-[var(--z-modal)] overflow-hidden flex items-center justify-center p-3 sm:p-3.5 bg-slate-950/45 backdrop-blur-xs animate-backdrop-in"
       >
         <div
           role="dialog"
@@ -47,7 +47,7 @@ export const AnotacoesModal: React.FC<AnotacoesModalProps> = ({
           className="modal-shell w-full max-w-lg rounded-2xl sm:rounded-3xl overflow-hidden flex flex-col max-h-[88dvh] animate-apple-pop"
         >
         {/* Header */}
-        <div className="modal-header-surface flex items-start sm:items-center justify-between gap-3 p-5 pb-4 shrink-0">
+        <div className="modal-header-surface flex items-start sm:items-center justify-between gap-3 p-3.5 pb-4 shrink-0">
           <div className="flex items-start sm:items-center gap-2 text-[var(--text-primary)] min-w-0 flex-1">
             <FileEdit className="w-[22px] h-[22px] text-[var(--action-primary)] shrink-0 mt-0.5 sm:mt-0" strokeWidth={2} />
             <h3 className="font-display text-base font-bold break-words leading-snug">
@@ -65,7 +65,7 @@ export const AnotacoesModal: React.FC<AnotacoesModalProps> = ({
         </div>
 
         {/* Content */}
-        <div className="modal-scroll-body flex-1 min-h-0 p-5 py-4 space-y-3">
+        <div className="modal-scroll-body flex-1 min-h-0 p-3.5 py-4 space-y-3">
           <p className="text-xs text-[var(--text-muted)] font-medium leading-relaxed">
             Registre ocorrências da turma, recados da coordenação ou observações para as reuniões pedagógicas:
           </p>

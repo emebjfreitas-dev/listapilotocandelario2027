@@ -87,8 +87,8 @@ export const AdminSystemCloudTab: React.FC<AdminSystemCloudTabProps> = ({
   };
 
   return (
-    <div className="space-y-4">
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+    <div className="space-y-2.5">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h2 className="font-display text-base sm:text-lg font-bold text-[var(--text-primary)] tracking-tight">
@@ -325,7 +325,7 @@ export const AdminSystemCloudTab: React.FC<AdminSystemCloudTabProps> = ({
       </section>
 
       {/* Área Técnica de Base JSON */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-start gap-3 min-w-0">
             <div className="w-10 h-10 rounded-xl bg-[var(--feedback-warning-bg)] text-[var(--feedback-warning-fg)] flex items-center justify-center shrink-0">
@@ -355,7 +355,7 @@ export const AdminSystemCloudTab: React.FC<AdminSystemCloudTabProps> = ({
           <LazyErrorBoundary resetKey="system_json_tools">
             <Suspense
               fallback={
-                <div className="rounded-2xl bg-[var(--surface-sunken)] p-6 flex items-center justify-center gap-2 text-xs font-semibold text-[var(--text-muted)]">
+                <div className="rounded-2xl bg-[var(--surface-sunken)] p-3.5 flex items-center justify-center gap-2 text-xs font-semibold text-[var(--text-muted)]">
                   <Loader2 className="w-4 h-4 text-[var(--action-primary)] animate-spin" />
                   <span>Carregando gerenciador de base JSON...</span>
                 </div>

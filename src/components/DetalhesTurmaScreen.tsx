@@ -175,7 +175,7 @@ const EstudanteCard: React.FC<EstudanteCardProps> = memo(({
   return (
     <article
       onClick={() => onToggleExpand(student.id)}
-      className={`rounded-3xl p-4 sm:p-5 flex flex-col justify-between gap-3 cursor-pointer select-none transition-all duration-150 min-w-0 ${
+      className={`rounded-3xl p-4 sm:p-3.5 flex flex-col justify-between gap-3 cursor-pointer select-none transition-all duration-150 min-w-0 ${
         isExpanded ? '' : 'h-full'
       } ${cardSurfaceClasses}`}
     >
@@ -1055,7 +1055,7 @@ const Peb1StudentCard: React.FC<Peb1StudentCardProps> = memo(({
 
   return (
     <article
-      className={`rounded-3xl p-4 sm:p-5 flex flex-col justify-between gap-3 transition-all duration-150 min-w-0 ${
+      className={`rounded-3xl p-4 sm:p-3.5 flex flex-col justify-between gap-3 transition-all duration-150 min-w-0 ${
         isExpanded ? 'glass-surface-strong' : 'h-full glass-surface hover:bg-[var(--surface-hover)]'
       }`}
     >
@@ -1318,7 +1318,7 @@ export const DetalhesTurmaScreen: React.FC<DetalhesTurmaScreenProps> = ({
     height: typeof window !== 'undefined' ? window.innerHeight : 800,
   }));
 
-  const PAGE_SIZE = 15;
+  const PAGE_SIZE = 500;
 
   useEffect(() => {
     setExpandedStudentId(null);
@@ -1705,7 +1705,7 @@ export const DetalhesTurmaScreen: React.FC<DetalhesTurmaScreenProps> = ({
   if (isPeb1) {
     return (
       <div className="flex flex-col w-full min-w-0 space-y-5 pb-16 animate-gentle-fade">
-        <header className="glass-surface-strong rounded-3xl p-5 sm:p-6 space-y-4 min-w-0">
+        <header className="glass-surface-strong rounded-3xl p-3.5 sm:p-3.5 space-y-2.5 min-w-0">
           <div className="flex items-center justify-between gap-3 flex-wrap min-w-0">
             <div className="min-w-0">
               <h1 className="text-2xl sm:text-3xl font-display font-bold text-[var(--text-primary)] tracking-tight leading-tight break-words">
@@ -1874,7 +1874,7 @@ export const DetalhesTurmaScreen: React.FC<DetalhesTurmaScreenProps> = ({
     <div className="flex flex-col w-full min-w-0 space-y-5 pb-16 animate-gentle-fade text-[var(--text-primary)]">
 
       {/* Painel Coeso da Turma & Controles */}
-      <section className="glass-surface-strong rounded-3xl p-5 sm:p-6 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-3.5 sm:p-3.5 space-y-2.5 min-w-0">
         {/* Linha 1: Título da Turma + Docentes + Ações */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
           <div className="min-w-0 flex-1 space-y-1">
@@ -2276,7 +2276,7 @@ export const DetalhesTurmaScreen: React.FC<DetalhesTurmaScreenProps> = ({
               : 0;
 
             return (
-              <div className="space-y-4">
+              <div className="space-y-2.5">
                 <div className="glass-surface rounded-3xl overflow-x-auto">
                   <div className="px-4 py-3 bg-[var(--surface-sunken)] flex flex-wrap items-center justify-between gap-2 text-[12px]">
                     <span className="font-semibold text-[var(--text-primary)]">Faltas seguidas:</span>

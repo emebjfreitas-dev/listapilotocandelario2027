@@ -322,7 +322,7 @@ export const GoogleDriveBackupModal: React.FC<GoogleDriveBackupModalProps> = ({
   return (
     <ModalPortal onClose={onClose}>
       <div
-        className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-5 overflow-hidden bg-slate-950/40 backdrop-blur-xs animate-backdrop-in"
+        className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-3.5 overflow-hidden bg-slate-950/40 backdrop-blur-xs animate-backdrop-in"
         onClick={onClose}
       >
         <div
@@ -362,7 +362,7 @@ export const GoogleDriveBackupModal: React.FC<GoogleDriveBackupModalProps> = ({
           </div>
 
           {/* Corpo Rolável */}
-          <div className="modal-scroll-body flex-1 p-5 sm:p-6 space-y-5 overflow-y-auto">
+          <div className="modal-scroll-body flex-1 p-3.5 sm:p-3.5 space-y-5 overflow-y-auto">
             {/* Resumo do Snapshot Atual */}
             <div className="grid grid-cols-3 gap-2.5">
               <div className="p-3.5 rounded-2xl bg-[var(--surface-sunken)] text-center">

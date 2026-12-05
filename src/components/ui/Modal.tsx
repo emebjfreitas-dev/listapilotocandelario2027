@@ -77,7 +77,7 @@ export const Modal: React.FC<ModalProps> = ({
             </div>
           )}
 
-          <div className="modal-scroll-body flex-1 p-4 sm:p-5">{children}</div>
+          <div className="modal-scroll-body flex-1 p-4 sm:p-3.5">{children}</div>
 
           {footer && (
             <div className="modal-footer-surface px-4 sm:px-5 py-3.5 shrink-0">{footer}</div>
