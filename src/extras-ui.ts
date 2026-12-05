@@ -21,10 +21,16 @@ atualizaRede();
 const topo = document.createElement('button');
 topo.textContent = '↑';
 topo.setAttribute('aria-label', 'Voltar ao topo');
-topo.style.cssText = 'position:fixed;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:0;background:var(--action-primary,#2340C8);color:#fff;font-size:20px;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:40;display:none;cursor:pointer';
+topo.style.cssText = 'position:fixed;left:16px;bottom:calc(92px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:0;background:var(--action-primary,#2340C8);color:#fff;font-size:20px;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:40;display:none;cursor:pointer';
 topo.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 document.body.appendChild(topo);
-window.addEventListener('scroll', () => { topo.style.display = window.scrollY > 400 ? 'block' : 'none'; }, { passive: true });
+let lastY = window.scrollY;
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (y < 400 || y > lastY + 4) topo.style.display = 'none';
+  else if (y < lastY - 4) topo.style.display = 'block';
+  lastY = y;
+}, { passive: true });
 
 window.addEventListener('beforeprint', () => {
   const d = document.createElement('div');
