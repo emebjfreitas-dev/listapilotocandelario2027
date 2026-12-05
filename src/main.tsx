@@ -1,3 +1,82 @@
+
+// __LP_QUEUE_TOOLS__
+if (typeof window !== "undefined") {
+  (window as any).__LP_INSPECT_QUEUE__ = async () => {
+    const lsItems = Object.entries(localStorage)
+      .filter(([k]) => /sync|queue|pend|offline|outbox|mutation/i.test(k))
+      .map(([k, v]) => `[LocalStorage] ${k}: ${v}`);
+
+    const idbItems: string[] = [];
+    if ("indexedDB" in window && typeof indexedDB.databases === "function") {
+      try {
+        const dbs = await indexedDB.databases();
+        for (const dbInfo of dbs) {
+          if (!dbInfo.name) continue;
+          await new Promise<void>((resolve) => {
+            const req = indexedDB.open(dbInfo.name!);
+            req.onsuccess = () => {
+              const db = req.result;
+              const stores = Array.from(db.objectStoreNames).filter((st) =>
+                /sync|queue|pend|offline|outbox|mutation/i.test(st)
+              );
+              if (stores.length === 0) {
+                db.close();
+                return resolve();
+              }
+              const tx = db.transaction(stores, "readonly");
+              let pendingReads = stores.length;
+              for (const st of stores) {
+                const getAll = tx.objectStore(st).getAll();
+                getAll.onsuccess = () => {
+                  if (getAll.result && getAll.result.length > 0) {
+                    idbItems.push(`[IndexedDB:${dbInfo.name}/${st}] ${JSON.stringify(getAll.result)}`);
+                  }
+                  if (--pendingReads === 0) { db.close(); resolve(); }
+                };
+                getAll.onerror = () => { if (--pendingReads === 0) { db.close(); resolve(); } };
+              }
+            };
+            req.onerror = () => resolve();
+          });
+        }
+      } catch {}
+    }
+
+    const report = [...lsItems, ...idbItems].join("\n\n") || "Nenhum registo legível encontrado nas chaves padrão (pode estar num store interno do Firebase/Dexie).";
+    const action = window.confirm(
+      "📦 CONTEÚDO DA FILA LOCAL:\n\n" +
+      report.slice(0, 750) +
+      "\n\n• Clique em OK para FORÇAR REENVIO e atualizar cache.\n• Clique em Cancelar para manter como está."
+    );
+    if (action) {
+      window.dispatchEvent(new Event("online"));
+      if ("serviceWorker" in navigator) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        for (const r of regs) await r.update();
+      }
+      setTimeout(() => window.location.reload(), 600);
+    }
+  };
+
+  (window as any).__LP_CLEAR_QUEUE__ = async () => {
+    if (!window.confirm("⚠️ Deseja descartar/limpar todas as pendências locais presas neste dispositivo?")) return;
+    Object.keys(localStorage)
+      .filter((k) => /sync|queue|pend|offline|outbox|mutation/i.test(k))
+      .forEach((k) => localStorage.removeItem(k));
+    if ("indexedDB" in window && typeof indexedDB.databases === "function") {
+      try {
+        const dbs = await indexedDB.databases();
+        for (const dbInfo of dbs) {
+          if (dbInfo.name && /sync|queue|pend|offline|outbox|localforage/i.test(dbInfo.name)) {
+            indexedDB.deleteDatabase(dbInfo.name);
+          }
+        }
+      } catch {}
+    }
+    window.location.reload();
+  };
+}
+
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
