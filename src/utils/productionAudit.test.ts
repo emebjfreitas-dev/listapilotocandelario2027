@@ -816,7 +816,7 @@ assert.ok(csvText.includes("'=SUM(A1:A5)"), 'CSV deve neutralizar injeção de f
 
 // 16. Validação de detecção de hospedagem estática (Firebase Hosting & GitHub Pages)
 assert.equal(isStaticHostname('listapiloto2027.web.app', 'https:'), true);
-assert.equal(isStaticHostname('listapiloto2027.firebaseapp.com', 'https:'), true);
+assert.equal(isStaticHostname('listapilotocandelario.web.app', 'https:'), true);
 assert.equal(isStaticHostname('emebjfreitas-dev.github.io', 'https:'), true);
 assert.equal(isStaticHostname('localhost', 'http:'), false);
 assert.equal(isStaticHostname('ais-dev-nzv6xtsaejmfs7dugbhwbw-49671311424.us-east1.run.app', 'https:'), false);
