@@ -13,7 +13,8 @@
     "verify:icons": "tsx scripts/verify-pwa-icons.ts",
     "lint": "tsc --noEmit",
     "test": "tsx src/utils/productionAudit.test.ts",
-    "deploy": "npm run build && firebase deploy --only hosting --project listapiloto2027"
+    "deploy": "git push origin main",
+    "deploy:firebase": "npm run build && firebase deploy --only hosting --project listapiloto2027"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",
