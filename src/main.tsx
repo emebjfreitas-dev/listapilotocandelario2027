@@ -122,3 +122,51 @@ if (typeof window !== 'undefined') {
   window.addEventListener('online', () => showNetStatus(true));
   if (!navigator.onLine) showNetStatus(false);
 }
+
+
+if (typeof window !== 'undefined') {
+  // Botão flutuante para copiar resumo rápido da tela atual
+  const copyBtn = document.createElement('button');
+  copyBtn.id = 'lp-copy-summary-btn';
+  copyBtn.type = 'button';
+  copyBtn.setAttribute('aria-label', 'Copiar resumo da tela');
+  copyBtn.title = 'Copiar resumo rápido da tela';
+  copyBtn.textContent = '📋';
+  copyBtn.style.cssText = 'position:fixed;right:16px;bottom:132px;z-index:9989;width:40px;height:40px;border-radius:9999px;background:#2563eb;color:#fff;font-size:16px;box-shadow:0 4px 14px rgba(37,99,235,0.3);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform 0.15s ease;';
+
+  copyBtn.onclick = async () => {
+    const title = document.querySelector('h1, h2')?.textContent?.trim() || 'Lista Piloto 2027';
+    const visibleLines = Array.from(document.querySelectorAll('main h3, main p, main span'))
+      .map(el => el.textContent?.trim() || '')
+      .filter(t => t.length > 2 && t.length < 90)
+      .slice(0, 12);
+    const uniqueLines = Array.from(new Set(visibleLines));
+    const report = `*${title}* (${new Date().toLocaleDateString('pt-BR')})\n` + uniqueLines.join('\n');
+
+    try {
+      await navigator.clipboard.writeText(report);
+      const orig = copyBtn.textContent;
+      copyBtn.textContent = '✔';
+      copyBtn.style.background = '#16a34a';
+      setTimeout(() => {
+        copyBtn.textContent = orig;
+        copyBtn.style.background = '#2563eb';
+      }, 1800);
+    } catch {
+      // Fallback silencioso caso o navegador bloqueie clipboard
+    }
+  };
+  document.body.appendChild(copyBtn);
+
+  // Atalho ESC limpa busca ativa e dispara evento de input para o React atualizar a lista
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const active = document.activeElement as HTMLInputElement | null;
+      if (active && active.tagName === 'INPUT' && active.value) {
+        const nativeSetter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value')?.set;
+        nativeSetter?.call(active, '');
+        active.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+    }
+  });
+}
