@@ -212,7 +212,7 @@ export const GoogleSheetsCredentialsModal: React.FC<GoogleSheetsCredentialsModal
           </div>
 
           {/* Corpo Rolável */}
-          <div className="modal-scroll-body flex-1 p-3.5 sm:p-3.5 space-y-5 overflow-y-auto">
+          <div className="modal-scroll-body flex-1 p-3.5 sm:p-3.5 space-y-5 overflow-y-auto pb-28">
             {/* Card de Status da Autorização OAuth */}
             <div className="p-4 rounded-2xl bg-[var(--surface-sunken)] space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2.5">

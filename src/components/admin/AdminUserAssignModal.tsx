@@ -298,7 +298,7 @@ export const AdminUserAssignModal: React.FC<AdminUserAssignModalProps> = ({
                 />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-64 overflow-y-auto pr-1">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-64 overflow-y-auto pb-28 pr-1">
                 {classes
                   .filter((c) => {
                     const q = searchQuery.trim().toLowerCase();
