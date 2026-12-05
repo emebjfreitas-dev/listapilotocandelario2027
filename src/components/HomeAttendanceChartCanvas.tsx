@@ -23,7 +23,7 @@ const HomeAttendanceChartCanvas: React.FC<HomeAttendanceChartCanvasProps> = ({
   onSelectClass,
 }) => {
   return (
-    <div className="w-full overflow-x-auto pb-1">
+    <div className="w-full overflow-x-auto pb-1 no-scrollbar">
       <div className="min-w-[1120px] w-full h-[290px] sm:h-[330px]">
         <ResponsiveContainer width="100%" height="100%">
           <BarChart

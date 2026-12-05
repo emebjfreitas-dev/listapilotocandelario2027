@@ -516,7 +516,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
             <div className="flex-1 flex flex-col min-h-0">
               {/* Barra de Abas e Busca */}
               <div className="px-5 py-3.5 space-y-3 shrink-0">
-                <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+                <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
                   {tabTitles.map((tab) => {
                     const isActive = tab === selectedTab;
                     return (
@@ -652,7 +652,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
                       </span>
                     </div>
 
-                    <div className="rounded-2xl overflow-x-auto bg-[var(--surface-base)] shadow-[var(--shadow-card)]">
+                    <div className="rounded-2xl overflow-x-auto bg-[var(--surface-base)] shadow-[var(--shadow-card)] no-scrollbar">
                       <table className="w-full text-left text-[12px] tabular-nums">
                         <thead className="bg-[var(--surface-sunken)] text-[var(--text-secondary)] font-semibold sticky top-0 z-10">
                           <tr>

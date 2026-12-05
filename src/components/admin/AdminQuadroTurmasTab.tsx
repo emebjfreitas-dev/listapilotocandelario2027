@@ -497,7 +497,7 @@ export const AdminQuadroTurmasTab: React.FC<AdminQuadroTurmasTabProps> = ({
             </div>
 
             {/* VISÃO DESKTOP */}
-            <div className="hidden lg:block overflow-x-auto rounded-2xl bg-[var(--surface-sunken)] shadow-[var(--shadow-card)]">
+            <div className="hidden lg:block overflow-x-auto rounded-2xl bg-[var(--surface-sunken)] shadow-[var(--shadow-card)] no-scrollbar">
               <table className="w-full text-left text-xs">
                 <thead className="bg-[var(--surface-elevated)] text-[var(--text-secondary)] font-semibold text-xs">
                   <tr>

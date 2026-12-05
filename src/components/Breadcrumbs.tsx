@@ -42,7 +42,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({
     <div className="mb-4 glass-surface rounded-2xl px-3 py-2 flex flex-wrap items-center justify-between gap-2.5 min-w-0">
       <nav
         aria-label="Caminho de navegação"
-        className="flex items-center gap-1.5 min-w-0 overflow-x-auto py-0.5 text-xs sm:text-[13px]"
+        className="flex items-center gap-1.5 min-w-0 overflow-x-auto py-0.5 text-xs sm:text-[13px] no-scrollbar"
       >
         {canGoBack && (
           <button

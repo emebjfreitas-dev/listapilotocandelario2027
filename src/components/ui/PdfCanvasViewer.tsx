@@ -395,7 +395,7 @@ export const PdfCanvasViewer: React.FC<PdfCanvasViewerProps> = ({
             <img
               src={imageObjectUrl}
               alt={title}
-              className="max-w-full rounded-xl shadow-[0_6px_20px_-8px_rgba(27,29,33,0.16)] bg-white"
+              className="max-w-full rounded-xl shadow-[0_6px_20px_-8px_rgba(27,29,33,0.16)] bg-white animate-card-enter transition-shadow duration-200"
               style={{
                 width: zoomScale === 1 ? 'auto' : `${Math.round(zoomScale * 100)}%`,
               }}

@@ -266,7 +266,7 @@ export const MinhasTurmasScreen: React.FC<MinhasTurmasScreenProps> = ({
         return (
           <div ref={classesTopRef} className="space-y-2.5 scroll-mt-24">
             {turmasViewMode === 'table' ? (
-        <div className="glass-surface rounded-3xl overflow-x-auto">
+        <div className="glass-surface rounded-3xl overflow-x-auto no-scrollbar">
           <table className="w-full text-left text-xs sm:text-sm min-w-[780px]">
             <thead className="bg-[var(--surface-sunken)] text-[var(--text-muted)] font-semibold text-xs">
               <tr>

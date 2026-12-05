@@ -234,7 +234,7 @@ export const AdminRbacMatrizTab: React.FC<AdminRbacMatrizTabProps> = ({
         </div>
 
         {/* Tabela Desktop */}
-        <div className="hidden md:block overflow-x-auto rounded-2xl bg-[var(--surface-elevated)] shadow-[var(--shadow-card)]">
+        <div className="hidden md:block overflow-x-auto rounded-2xl bg-[var(--surface-elevated)] shadow-[var(--shadow-card)] no-scrollbar">
           <table className="w-full text-left text-xs">
             <thead className="bg-[var(--surface-sunken)] text-[var(--text-secondary)] text-xs font-semibold">
               <tr>

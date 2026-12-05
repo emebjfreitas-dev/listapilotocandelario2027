@@ -797,7 +797,7 @@ export const RegistroFrequenciaMensalScreen: React.FC<RegistroFrequenciaMensalSc
               ref={monthStripRef}
               role="tablist"
               aria-label="Meses letivos de 2027"
-              className="flex-1 flex items-center gap-1 overflow-x-auto snap-x [scrollbar-width:none] [&::-webkit-scrollbar]:hidden min-w-0"
+              className="flex-1 flex items-center gap-1 overflow-x-auto snap-x [scrollbar-width:none] [&::-webkit-scrollbar]:hidden min-w-0 no-scrollbar"
             >
               {MONTHLY_SCHOOL_DAYS_2027.map((m) => {
                 const isSelected = m.month.toLowerCase() === selectedMonthName.toLowerCase();

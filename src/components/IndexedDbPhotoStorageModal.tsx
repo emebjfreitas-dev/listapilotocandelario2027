@@ -876,7 +876,7 @@ export const IndexedDbPhotoStorageModal: React.FC<IndexedDbPhotoStorageModalProp
               </div>
             ) : (
               <div className="bg-[var(--surface-sunken)] rounded-2xl overflow-hidden shadow-xs">
-                <div className="overflow-x-auto max-h-[320px] overflow-y-auto">
+                <div className="overflow-x-auto max-h-[320px] overflow-y-auto no-scrollbar">
                   <table className="w-full text-left text-xs">
                     <thead className="bg-[var(--surface-elevated)] text-[var(--text-secondary)] font-bold sticky top-0 z-10 shadow-2xs">
                       <tr>

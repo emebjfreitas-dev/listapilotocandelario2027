@@ -478,7 +478,7 @@ export const UploadFotoModal: React.FC<UploadFotoModalProps> = ({
             {/* Strip horizontal rolável de alunos */}
             <div
               ref={carouselContainerRef}
-              className="flex items-center gap-1.5 overflow-x-auto pb-1 pt-0.5 scrollbar-thin"
+              className="flex items-center gap-1.5 overflow-x-auto pb-1 pt-0.5 scrollbar-thin no-scrollbar"
             >
               {sortedStudents.map((st) => {
                 const isCurrent = st.id === student.id;

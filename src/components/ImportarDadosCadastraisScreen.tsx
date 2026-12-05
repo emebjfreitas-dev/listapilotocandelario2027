@@ -687,7 +687,7 @@ export const ImportarDadosCadastraisScreen: React.FC<ImportarDadosCadastraisScre
           {/* Tabela Prévia de Alterações */}
           {pagedChanges.length > 0 ? (
             <div className="rounded-2xl bg-[var(--surface-elevated)] overflow-hidden shadow-[var(--shadow-card)]">
-              <div className="overflow-x-auto">
+              <div className="overflow-x-auto no-scrollbar">
                 <table className="w-full text-left text-xs">
                   <thead>
                     <tr className="bg-[var(--surface-sunken)] text-[var(--text-muted)]">

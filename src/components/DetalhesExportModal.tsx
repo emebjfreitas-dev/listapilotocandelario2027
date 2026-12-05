@@ -390,7 +390,7 @@ export const DetalhesExportModal: React.FC<DetalhesExportModalProps> = ({
                 </div>
               </div>
 
-              <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+              <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
                 <button
                   type="button"
                   onClick={() => setActiveCategoryFilter('all')}
@@ -555,7 +555,7 @@ export const DetalhesExportModal: React.FC<DetalhesExportModalProps> = ({
               </span>
             </div>
 
-            <div className="rounded-xl overflow-x-auto bg-[var(--surface-sunken)]">
+            <div className="rounded-xl overflow-x-auto bg-[var(--surface-sunken)] no-scrollbar">
               <table className="w-full text-left text-[12px]">
                 <thead className="bg-[var(--action-primary)] text-[var(--text-on-primary)] font-semibold uppercase whitespace-nowrap">
                   <tr>

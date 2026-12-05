@@ -802,7 +802,7 @@ export const ImportarDeficienciasHtmScreen: React.FC<ImportarDeficienciasHtmScre
           </div>
 
           {/* Desktop Zebra Table */}
-          <div className="hidden lg:block overflow-x-auto rounded-2xl bg-[var(--surface-sunken)]">
+          <div className="hidden lg:block overflow-x-auto rounded-2xl bg-[var(--surface-sunken)] no-scrollbar">
             <table className="w-full text-left text-xs">
               <thead className="bg-[var(--surface-sunken)] text-[var(--text-secondary)] font-semibold text-xs">
                 <tr>

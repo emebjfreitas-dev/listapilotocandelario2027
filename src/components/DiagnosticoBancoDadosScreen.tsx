@@ -1516,7 +1516,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
             </div>
 
             {/* Tabela Desktop com Zebra Striping */}
-            <div className="hidden lg:block overflow-x-auto rounded-2xl bg-[var(--surface-sunken)]">
+            <div className="hidden lg:block overflow-x-auto rounded-2xl bg-[var(--surface-sunken)] no-scrollbar">
               <table className="w-full text-left text-xs sm:text-[13px]">
                 <thead className="bg-[var(--surface-elevated)] text-[var(--text-secondary)] shadow-2xs font-semibold text-xs">
                   <tr>

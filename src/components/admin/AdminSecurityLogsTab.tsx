@@ -185,7 +185,7 @@ export const AdminSecurityLogsTab: React.FC<AdminSecurityLogsTabProps> = ({
           </div>
 
           {/* Tabela Desktop Auditoria */}
-          <div className="hidden lg:block overflow-x-auto max-h-[520px] rounded-2xl bg-[var(--surface-elevated)] shadow-[var(--shadow-card)]">
+          <div className="hidden lg:block overflow-x-auto max-h-[520px] rounded-2xl bg-[var(--surface-elevated)] shadow-[var(--shadow-card)] no-scrollbar">
             <table className="w-full text-left text-xs">
               <thead className="bg-[var(--surface-sunken)] text-[var(--text-secondary)] text-xs font-semibold sticky top-0 z-10">
                 <tr>

@@ -795,7 +795,7 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
 
         {/* Carousel / Switcher dos Estudantes da Turma com Efeito Tátil Suave */}
         {orderedList.length > 1 && onSelectStudent && (
-          <div className="px-4 sm:px-6 py-2.5 bg-[var(--surface-sunken)] overflow-x-auto modal-scroll-body flex items-center gap-2 shrink-0 select-none">
+          <div className="px-4 sm:px-6 py-2.5 bg-[var(--surface-sunken)] overflow-x-auto modal-scroll-body flex items-center gap-2 shrink-0 select-none no-scrollbar">
             <span className="text-[11px] font-bold text-[var(--text-muted)] uppercase tracking-wider shrink-0 mr-1 hidden sm:inline">
               Estudantes:
             </span>

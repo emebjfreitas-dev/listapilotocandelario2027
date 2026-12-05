@@ -214,7 +214,7 @@ export const ResumoFaltasCriticasCard: React.FC<ResumoFaltasCriticasCardProps> =
                 <button
                   key={val}
                   type="button"
-                  onClick={() => handleUpdateThreshold(val)}
+                  onClick={() => { if (typeof navigator !== "undefined" && navigator.vibrate) navigator.vibrate(10); handleUpdateThreshold(val); }}
                   aria-pressed={threshold === val}
                   className={`min-h-[34px] px-3 rounded-xl text-xs font-semibold tabular-nums transition-all duration-150 active:scale-95 cursor-pointer whitespace-nowrap text-center ${
                     threshold === val

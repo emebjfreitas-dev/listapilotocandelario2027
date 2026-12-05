@@ -1155,7 +1155,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
             </div>
 
             {/* Grade Clicável 7 Colunas Sem Bordas */}
-            <div className="overflow-x-auto">
+            <div className="overflow-x-auto no-scrollbar">
               <div className="grid grid-cols-7 gap-1.5 min-w-[520px]">
                 {['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'].map((dayName, idx) => (
                   <div
@@ -1405,7 +1405,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
               </div>
             </div>
 
-            <div className="max-h-72 overflow-y-auto overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl">
+            <div className="max-h-72 overflow-y-auto overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl no-scrollbar">
               <table className="w-full min-w-[520px] text-left text-xs">
                 <thead className="sticky top-0 bg-[var(--surface-elevated)] text-[var(--text-primary)] font-bold z-10 shadow-2xs">
                   <tr>
@@ -1509,7 +1509,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
             </div>
           </div>
 
-          <div className="max-h-96 overflow-y-auto overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl">
+          <div className="max-h-96 overflow-y-auto overflow-x-auto bg-[var(--surface-sunken)] rounded-2xl no-scrollbar">
             <table className="w-full min-w-[540px] text-left text-xs">
               <thead className="sticky top-0 bg-[var(--surface-elevated)] text-[var(--text-primary)] font-bold z-10 shadow-2xs">
                 <tr>
@@ -1607,7 +1607,7 @@ export const DiasLetivosScreen: React.FC<DiasLetivosScreenProps> = ({
             </p>
           </div>
 
-          <div className="max-h-96 overflow-x-auto overflow-y-auto bg-[var(--surface-sunken)] rounded-2xl">
+          <div className="max-h-96 overflow-x-auto overflow-y-auto bg-[var(--surface-sunken)] rounded-2xl no-scrollbar">
             <table className="w-full min-w-[600px] text-left text-xs">
               <thead className="sticky top-0 bg-[var(--surface-elevated)] text-[var(--text-primary)] font-bold z-10 shadow-2xs">
                 <tr>

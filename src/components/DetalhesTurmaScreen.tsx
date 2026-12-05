@@ -2277,7 +2277,7 @@ export const DetalhesTurmaScreen: React.FC<DetalhesTurmaScreenProps> = ({
 
             return (
               <div className="space-y-2.5">
-                <div className="glass-surface rounded-3xl overflow-x-auto">
+                <div className="glass-surface rounded-3xl overflow-x-auto no-scrollbar">
                   <div className="px-4 py-3 bg-[var(--surface-sunken)] flex flex-wrap items-center justify-between gap-2 text-[12px]">
                     <span className="font-semibold text-[var(--text-primary)]">Faltas seguidas:</span>
                     <div className="flex flex-wrap items-center gap-2">
