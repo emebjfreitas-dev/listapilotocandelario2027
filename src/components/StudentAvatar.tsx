@@ -454,7 +454,7 @@ export const StudentAvatar: React.FC<StudentAvatarProps> = ({
               </button>
 
               <div className="w-full bg-slate-950 flex items-center justify-center overflow-hidden min-h-[260px] max-h-[72dvh]">
-                <img
+                <img loading="lazy" decoding="async"
                   src={activeLightboxUrl}
                   alt={`Foto ampliada de ${effectiveName}`}
                   referrerPolicy="no-referrer"
