@@ -21,7 +21,7 @@ atualizaRede();
 const topo = document.createElement('button');
 topo.textContent = '↑';
 topo.setAttribute('aria-label', 'Voltar ao topo');
-topo.style.cssText = 'position:fixed;right:16px;bottom:56px;width:44px;height:44px;border-radius:50%;border:0;background:#1a73e8;color:#fff;font-size:20px;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:9998;display:none;cursor:pointer';
+topo.style.cssText = 'position:fixed;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:0;background:var(--action-primary,#2340C8);color:#fff;font-size:20px;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:40;display:none;cursor:pointer';
 topo.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 document.body.appendChild(topo);
 window.addEventListener('scroll', () => { topo.style.display = window.scrollY > 400 ? 'block' : 'none'; }, { passive: true });
