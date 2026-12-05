@@ -1,0 +1,72 @@
+name: Deploy Automatico em Tempo Real - GitHub Pages (EMEB Joaquim Candelario de Freitas)
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages'
+  cancel-in-progress: true
+
+jobs:
+  build_and_deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Checkout do Código
+        uses: actions/checkout@v4
+
+      - name: 2. Configurar GitHub Pages
+        id: pages
+        continue-on-error: true
+        uses: actions/configure-pages@v5
+        with:
+          token: ${{ secrets.GH_PAGES_TOKEN || github.token }}
+
+      - name: 2b. Diagnóstico de Configuração Pages
+        if: steps.pages.outcome == 'failure'
+        run: |
+          echo "::notice title=Configuração GitHub Pages::Para publicação direta via GitHub Actions, verifique se em 'Settings > Pages > Build and deployment > Source' está selecionado 'GitHub Actions'."
+
+      - name: 3. Configurar Node.js 22 com Cache npm
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: 4. Instalar Dependências Otimizadas
+        run: npm ci --legacy-peer-deps || npm install --legacy-peer-deps --no-audit --no-fund
+
+      - name: 5. Validação de Integridade e Testes de Produção
+        run: npm run test --if-present
+
+      - name: 6. Compilar Aplicativo (Vite Build)
+        env:
+          VITE_CONFIG_NATIVE_IGNORE_WARNING: 'true'
+          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path || '/listapilotocandelario2027/' }}
+        run: npm run build
+
+      - name: 7. Garantir Fallback SPA (404.html), .nojekyll e Desabilitar Processamento Jekyll
+        run: |
+          cp dist/index.html dist/404.html
+          touch dist/.nojekyll
+          rm -f dist/CNAME
+
+      - name: 8. Enviar Artefato da Build
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './dist'
+
+      - name: 9. Publicar em Tempo Real no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
