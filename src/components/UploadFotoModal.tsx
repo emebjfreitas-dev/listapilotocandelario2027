@@ -417,7 +417,7 @@ export const UploadFotoModal: React.FC<UploadFotoModalProps> = ({
           className="modal-shell w-full max-w-xl rounded-3xl overflow-hidden flex flex-col max-h-[88dvh] animate-apple-pop"
         >
         {/* Header Modal com Título e Fechar */}
-        <div className="modal-header-surface flex items-center justify-between p-4 sm:p-5 pb-3 shrink-0">
+        <div className="modal-header-surface flex items-center justify-between p-4 sm:p-3.5 pb-3 shrink-0">
           <div className="flex items-center gap-3 min-w-0">
             <div className="w-10 h-10 rounded-2xl bg-[var(--action-primary-soft)] text-[var(--action-primary)] flex items-center justify-center shrink-0">
               <Camera className="w-[22px] h-[22px]" strokeWidth={2} />
@@ -521,7 +521,7 @@ export const UploadFotoModal: React.FC<UploadFotoModalProps> = ({
         )}
 
         {/* Scrollable Body */}
-        <div className="modal-scroll-body flex-1 p-4 sm:p-5 space-y-4">
+        <div className="modal-scroll-body flex-1 p-4 sm:p-3.5 space-y-2.5">
           {/* Card do Estudante Atual */}
           <div className="flex items-center justify-between gap-3 p-3.5 bg-[var(--surface-sunken)] rounded-2xl">
             <div className="flex items-center gap-3.5 min-w-0">
@@ -574,7 +574,7 @@ export const UploadFotoModal: React.FC<UploadFotoModalProps> = ({
           <div
             onDragOver={(e) => e.preventDefault()}
             onDrop={handleDrop}
-            className="p-6 bg-[var(--surface-sunken)] hover:bg-[var(--surface-elevated)] rounded-2xl transition-all duration-200 flex flex-col items-center justify-center text-center space-y-3 shadow-[var(--shadow-card)]"
+            className="p-3.5 bg-[var(--surface-sunken)] hover:bg-[var(--surface-elevated)] rounded-2xl transition-all duration-200 flex flex-col items-center justify-center text-center space-y-3 shadow-[var(--shadow-card)]"
           >
             <input
               ref={fileInputRef}

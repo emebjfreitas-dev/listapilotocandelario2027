@@ -84,7 +84,7 @@ export const HomeAttendanceChart: React.FC<HomeAttendanceChartProps> = ({
   }, [hasData, isNearViewport]);
 
   return (
-    <Card variant="glass" noPadding className="p-5 sm:p-7 space-y-5 min-w-0">
+    <Card variant="glass" noPadding className="p-3.5 sm:p-7 space-y-5 min-w-0">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
         <div className="min-w-0">
           <h2 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-primary)] tracking-tight flex items-center gap-2.5 min-w-0">

@@ -526,9 +526,9 @@ export const PwaIconsHealthScanner: React.FC = () => {
   const allHealthy = !isScanning && errorCount === 0 && warningCount === 0;
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-2.5">
       {/* Cabeçalho da Auditoria PWA e Ícones iOS/Android */}
-      <section className="glass-surface rounded-3xl p-4 sm:p-5 space-y-4">
+      <section className="glass-surface rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div className="space-y-1">
             <div className="flex flex-wrap items-center gap-2">
@@ -694,7 +694,7 @@ export const PwaIconsHealthScanner: React.FC = () => {
       </section>
 
       {/* Grid Visual de Escaneamento Arquivo a Arquivo */}
-      <section className="glass-surface rounded-3xl p-4 sm:p-5 space-y-3">
+      <section className="glass-surface rounded-3xl p-4 sm:p-3.5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h3 className="text-sm sm:text-base font-semibold text-[var(--text-primary)]">
             Status Individual dos Arquivos na Pasta Pública

@@ -134,7 +134,7 @@ export function formatFichaFieldInput(
 
   if (key === 'cartaoSus') {
     if (!/^[\d\s.-]*$/.test(nextValue)) return nextValue;
-    const d = nextValue.replace(/\D/g, '').slice(0, 15);
+    const d = nextValue.replace(/\D/g, '');
     const parts = [d.slice(0, 3), d.slice(3, 7), d.slice(7, 11), d.slice(11, 15)].filter(Boolean);
     return parts.join(' ');
   }

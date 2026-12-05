@@ -269,9 +269,9 @@ export const FamiliasMultiplosAlunosView: React.FC<FamiliasMultiplosAlunosViewPr
   };
 
   return (
-    <div className="space-y-4 min-w-0">
+    <div className="space-y-2.5 min-w-0">
       {/* Cabeçalho e Resumo Numérico Limpo */}
-      <div className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+      <div className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div className="space-y-1 min-w-0">
             <h2 className="text-base sm:text-lg font-display font-bold text-[var(--text-primary)] tracking-tight flex items-center gap-2">
@@ -458,7 +458,7 @@ export const FamiliasMultiplosAlunosView: React.FC<FamiliasMultiplosAlunosViewPr
             return (
               <article
                 key={fam.id}
-                className={`rounded-3xl p-4 sm:p-5 flex flex-col justify-between space-y-3 min-w-0 transition-all duration-200 ${
+                className={`rounded-3xl p-4 sm:p-3.5 flex flex-col justify-between space-y-3 min-w-0 transition-all duration-200 ${
                   fam.hasAlert
                     ? 'bg-[var(--feedback-danger-bg)] shadow-[var(--shadow-card)]'
                     : 'glass-surface hover:bg-[var(--surface-hover)]'
@@ -669,7 +669,7 @@ export const FamiliasMultiplosAlunosModal: React.FC<
         role="dialog"
         aria-modal="true"
         aria-label="Famílias com Múltiplos Alunos na Escola"
-        className="fixed inset-0 z-[var(--z-modal)] overflow-hidden flex items-center justify-center p-3 sm:p-5 bg-slate-950/45 backdrop-blur-xs animate-backdrop-in"
+        className="fixed inset-0 z-[var(--z-modal)] overflow-hidden flex items-center justify-center p-3 sm:p-3.5 bg-slate-950/45 backdrop-blur-xs animate-backdrop-in"
       >
         <div
           onClick={(e) => e.stopPropagation()}
@@ -694,7 +694,7 @@ export const FamiliasMultiplosAlunosModal: React.FC<
             </button>
           </div>
 
-          <div className="flex-1 min-h-0 modal-scroll-body p-3 sm:p-5">
+          <div className="flex-1 min-h-0 modal-scroll-body p-3 sm:p-3.5">
             <FamiliasMultiplosAlunosView
               allClasses={allClasses}
               compact

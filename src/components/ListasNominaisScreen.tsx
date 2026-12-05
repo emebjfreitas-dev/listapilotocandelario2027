@@ -659,7 +659,7 @@ export const ListasNominaisScreen: React.FC<ListasNominaisScreenProps> = ({
       )}
 
       {/* CABEÇALHO DA TELA BOLSA FAMÍLIA */}
-      <header className="glass-surface-strong rounded-3xl p-5 sm:p-7 space-y-4 min-w-0">
+      <header className="glass-surface-strong rounded-3xl p-3.5 sm:p-7 space-y-2.5 min-w-0">
         <div className="flex items-center justify-between gap-3 flex-wrap min-w-0">
           <div className="flex items-center gap-3 min-w-0">
             <div className="min-w-0">
@@ -834,7 +834,7 @@ export const ListasNominaisScreen: React.FC<ListasNominaisScreenProps> = ({
       {/* =====================================================================
           CAMPO ADMIN: COLAR LISTA DE BENEFICIÁRIOS E COMPUTAR FALTAS NO BIMESTRE
           ===================================================================== */}
-      <section className="glass-surface-strong rounded-3xl p-5 sm:p-6 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-3.5 sm:p-3.5 space-y-2.5 min-w-0">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="min-w-0 space-y-0.5">
             <div className="flex flex-wrap items-center gap-2">
@@ -1027,7 +1027,7 @@ export const ListasNominaisScreen: React.FC<ListasNominaisScreenProps> = ({
       {/* =====================================================================
           SISTEMA DE ABAS POR TURMA & GRUPOS ESCOLARES (NOVA NAVEGAÇÃO RÁPIDA)
           ===================================================================== */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5 min-w-0">
         {/* Nível 1: Seletor Segmentado de Grupo Escolar */}
         <div className="space-y-2 min-w-0">
           <div className="flex items-center justify-between gap-2 flex-wrap min-w-0">
@@ -1208,7 +1208,7 @@ export const ListasNominaisScreen: React.FC<ListasNominaisScreenProps> = ({
 
       {/* PAINEL HERO DA TURMA ATIVA (QUANDO UMA TURMA INDIVIDUAL ESTÁ SELECIONADA) */}
       {activeSelectedClass && (
-        <section className="glass-surface-strong rounded-3xl p-6 sm:p-7 space-y-4 animate-gentle-fade text-[var(--text-primary)]">
+        <section className="glass-surface-strong rounded-3xl p-3.5 sm:p-7 space-y-2.5 animate-gentle-fade text-[var(--text-primary)]">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="space-y-1">
               <div className="flex items-center gap-2 flex-wrap">
@@ -1296,7 +1296,7 @@ export const ListasNominaisScreen: React.FC<ListasNominaisScreenProps> = ({
           )}
         </div>
       ) : (
-        <div ref={listTopRef} className="space-y-6 scroll-mt-24">
+        <div ref={listTopRef} className="space-y-3 scroll-mt-24">
           {paginatedGroupedByClass.map((group) => {
             const isInfantil =
               group.cls.name.toUpperCase().startsWith('GRUPO') ||
@@ -1344,7 +1344,7 @@ export const ListasNominaisScreen: React.FC<ListasNominaisScreenProps> = ({
                       return (
                         <article
                           key={`${cls.id}-${student.id}`}
-                          className={`rounded-3xl p-4 sm:p-5 flex flex-col justify-between gap-3.5 min-w-0 card-interactive shadow-[var(--shadow-card)] ${
+                          className={`rounded-3xl p-4 sm:p-3.5 flex flex-col justify-between gap-3.5 min-w-0 card-interactive shadow-[var(--shadow-card)] ${
                             isBelowTarget
                               ? 'bg-[var(--feedback-danger-bg)] hover:brightness-95'
                               : 'glass-surface hover:bg-[var(--surface-hover)]'

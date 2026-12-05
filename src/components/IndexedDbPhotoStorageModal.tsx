@@ -394,7 +394,7 @@ export const IndexedDbPhotoStorageModal: React.FC<IndexedDbPhotoStorageModalProp
         </div>
 
         {/* Conteúdo rolável */}
-        <div className="modal-scroll-body flex-1 min-h-0 p-4 sm:p-6 space-y-5">
+        <div className="modal-scroll-body flex-1 min-h-0 p-4 sm:p-3.5 space-y-5">
           {statusBanner && (
             <div
               role="status"
@@ -487,7 +487,7 @@ export const IndexedDbPhotoStorageModal: React.FC<IndexedDbPhotoStorageModalProp
           </div>
 
           {/* Barra visual de distribuição e Ação Principal em 1 Clique */}
-          <div className="p-4 sm:p-5 rounded-2xl bg-[var(--surface-sunken)] space-y-4">
+          <div className="p-4 sm:p-3.5 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="space-y-1">
                 <h3 className="font-display text-sm font-bold text-[var(--text-primary)]">

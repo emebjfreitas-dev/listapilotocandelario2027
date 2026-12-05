@@ -147,7 +147,7 @@ export const DetalhesExportModal: React.FC<DetalhesExportModalProps> = ({
   return (
     <ModalPortal onClose={onClose}>
       <div
-        className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-5 bg-slate-950/45 backdrop-blur-xs overflow-hidden animate-backdrop-in"
+        className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-3.5 bg-slate-950/45 backdrop-blur-xs overflow-hidden animate-backdrop-in"
         onClick={onClose}
       >
         <div
@@ -201,7 +201,7 @@ export const DetalhesExportModal: React.FC<DetalhesExportModalProps> = ({
         </div>
 
         {/* Corpo Principal Rolável */}
-        <div className="flex-1 min-h-0 modal-scroll-body p-4 sm:p-5 space-y-4">
+        <div className="flex-1 min-h-0 modal-scroll-body p-4 sm:p-3.5 space-y-2.5">
           {/* 1. Modelos Rápidos */}
           <div className="bg-[var(--surface-elevated)] rounded-2xl p-4 space-y-2.5 shadow-[var(--shadow-card)]">
             <div className="flex flex-wrap items-center justify-between gap-2">

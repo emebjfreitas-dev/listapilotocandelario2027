@@ -377,7 +377,7 @@ export const ImportarDeficienciasHtmScreen: React.FC<ImportarDeficienciasHtmScre
 
   if (!isStrictAdmin) {
     return (
-      <div className="max-w-lg mx-auto my-12 p-8 glass-surface-strong rounded-3xl text-center space-y-4">
+      <div className="max-w-lg mx-auto my-12 p-8 glass-surface-strong rounded-3xl text-center space-y-2.5">
         <div className="w-14 h-14 rounded-2xl bg-[var(--feedback-danger-bg)] text-[var(--feedback-danger-fg)] flex items-center justify-center mx-auto">
           <Lock className="w-7 h-7" />
         </div>
@@ -402,8 +402,8 @@ export const ImportarDeficienciasHtmScreen: React.FC<ImportarDeficienciasHtmScre
     <div
       className={
         embedded
-          ? 'w-full min-w-0 space-y-4 text-[var(--text-primary)] animate-gentle-fade'
-          : 'w-full min-w-0 max-w-[1600px] mx-auto space-y-4 pb-20 text-[var(--text-primary)] animate-gentle-fade'
+          ? 'w-full min-w-0 space-y-2.5 text-[var(--text-primary)] animate-gentle-fade'
+          : 'w-full min-w-0 max-w-[1600px] mx-auto space-y-2.5 pb-20 text-[var(--text-primary)] animate-gentle-fade'
       }
     >
       {feedback && (
@@ -435,7 +435,7 @@ export const ImportarDeficienciasHtmScreen: React.FC<ImportarDeficienciasHtmScre
       )}
 
       {/* Cabeçalho */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-6 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5 min-w-0">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
           <div className="space-y-1 min-w-0 flex-1">
             {!embedded && (
@@ -508,7 +508,7 @@ export const ImportarDeficienciasHtmScreen: React.FC<ImportarDeficienciasHtmScre
             }
           }}
           onClick={() => fileInputRef.current?.click()}
-          className={`rounded-3xl p-6 sm:p-8 text-center cursor-pointer transition-all duration-150 space-y-3 ${
+          className={`rounded-3xl p-3.5 sm:p-8 text-center cursor-pointer transition-all duration-150 space-y-3 ${
             isDragging
               ? 'bg-[var(--action-primary-soft)] scale-[1.005] shadow-[var(--shadow-elevated)]'
               : 'bg-[var(--surface-sunken)] hover:bg-[var(--action-primary-soft)] shadow-[var(--shadow-card)]'
@@ -614,7 +614,7 @@ export const ImportarDeficienciasHtmScreen: React.FC<ImportarDeficienciasHtmScre
 
       {/* Pré-visualização e Confirmação */}
       {rows.length > 0 && (
-        <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4 min-w-0">
+        <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5 min-w-0">
           {parsedFiles.length > 0 && (
             <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--text-secondary)]">
               {parsedFiles.map((pf) => (

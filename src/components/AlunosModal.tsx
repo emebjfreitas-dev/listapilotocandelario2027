@@ -75,7 +75,7 @@ export const AlunosModal: React.FC<AlunosModalProps> = ({
           aria-modal="true"
           aria-label={`Relação de estudantes — ${className}`}
           onClick={(e) => e.stopPropagation()}
-          className="modal-shell w-full max-w-4xl rounded-2xl sm:rounded-3xl p-4 sm:p-6 overflow-hidden flex flex-col max-h-[88dvh] animate-apple-pop"
+          className="modal-shell w-full max-w-4xl rounded-2xl sm:rounded-3xl p-4 sm:p-3.5 overflow-hidden flex flex-col max-h-[88dvh] animate-apple-pop"
         >
         {/* Header: Proporcional e Elegante */}
         <div className="flex items-center justify-between gap-3 pb-3 shrink-0">
@@ -129,7 +129,7 @@ export const AlunosModal: React.FC<AlunosModalProps> = ({
         </div>
 
         {/* Main Content: 1-Col on Mobile, 12-Col Master-Detail Split on Widescreen Desktop */}
-        <div className="flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-12 lg:gap-5 overflow-hidden">
+        <div className="flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-12 lg:gap-3.5 overflow-hidden">
           {/* Left Column (7 cols on Widescreen): Responsive Grid of Students */}
           <div className="lg:col-span-7 modal-scroll-body pr-1 space-y-2 sm:space-y-0 sm:grid sm:grid-cols-2 sm:gap-2.5 content-start flex-1">
             {filtered.map((student) => {
@@ -218,7 +218,7 @@ export const AlunosModal: React.FC<AlunosModalProps> = ({
 
           {/* Right Column (5 cols on Widescreen, Bottom Card on Mobile): Selected Student Detail Ficha */}
           {selectedStudent && (
-            <div className="mt-3 lg:mt-0 lg:col-span-5 p-4 sm:p-5 bg-[var(--surface-sunken)] rounded-2xl flex flex-col justify-between gap-3 max-h-[42vh] lg:max-h-full modal-scroll-body">
+            <div className="mt-3 lg:mt-0 lg:col-span-5 p-4 sm:p-3.5 bg-[var(--surface-sunken)] rounded-2xl flex flex-col justify-between gap-3 max-h-[42vh] lg:max-h-full modal-scroll-body">
               <div className="space-y-3">
                 <div className="flex items-center justify-between pb-2">
                   <span className="text-xs font-semibold text-[var(--action-primary)] uppercase tracking-wide tabular-nums">

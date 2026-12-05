@@ -125,7 +125,7 @@ export const MinhasTurmasScreen: React.FC<MinhasTurmasScreenProps> = ({
   return (
     <div className="flex flex-col w-full min-w-0 max-w-[1600px] mx-auto space-y-5 pb-16 animate-gentle-fade text-[var(--text-primary)]">
       {/* Cabeçalho Institucional */}
-      <Card variant="glass" className="p-6 sm:p-7">
+      <Card variant="glass" className="p-3.5 sm:p-7">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
           <div className="space-y-1.5 min-w-0 flex-1">
             <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-[var(--text-primary)] break-words">
@@ -264,7 +264,7 @@ export const MinhasTurmasScreen: React.FC<MinhasTurmasScreenProps> = ({
         };
 
         return (
-          <div ref={classesTopRef} className="space-y-4 scroll-mt-24">
+          <div ref={classesTopRef} className="space-y-2.5 scroll-mt-24">
             {turmasViewMode === 'table' ? (
         <div className="glass-surface rounded-3xl overflow-x-auto">
           <table className="w-full text-left text-xs sm:text-sm min-w-[780px]">
@@ -372,7 +372,7 @@ export const MinhasTurmasScreen: React.FC<MinhasTurmasScreenProps> = ({
                   key={cls.id}
                   type="button"
                   onClick={() => onSelectClassForDetails(cls)}
-                  className="@container w-full min-w-0 text-left glass-surface hover:bg-[var(--surface-hover)] rounded-2xl p-5 card-interactive flex flex-col justify-between gap-3 cursor-pointer group min-h-[124px] transition-all"
+                  className="@container w-full min-w-0 text-left glass-surface hover:bg-[var(--surface-hover)] rounded-2xl p-3.5 card-interactive flex flex-col justify-between gap-3 cursor-pointer group min-h-[124px] transition-all"
                 >
                   <div className="flex items-start justify-between gap-2.5 w-full min-w-0">
                     <div className="flex items-center gap-3 min-w-0 flex-1">

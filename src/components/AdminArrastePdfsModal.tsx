@@ -840,7 +840,7 @@ export const AdminArrastePdfsModal: React.FC<AdminArrastePdfsModalProps> = ({
     >
       {/* Cabeçalho */}
       <div
-        className={`flex items-start sm:items-center justify-between gap-3 p-4 sm:p-5 shrink-0 ${
+        className={`flex items-start sm:items-center justify-between gap-3 p-4 sm:p-3.5 shrink-0 ${
           embedded ? 'bg-[var(--surface-sunken)]' : 'modal-header-surface'
         }`}
       >
@@ -870,7 +870,7 @@ export const AdminArrastePdfsModal: React.FC<AdminArrastePdfsModalProps> = ({
       </div>
 
       {/* Corpo */}
-      <div className={embedded ? 'p-4 sm:p-6 space-y-4' : 'modal-scroll-body flex-1 p-4 sm:p-6 space-y-4'}>
+      <div className={embedded ? 'p-4 sm:p-3.5 space-y-2.5' : 'modal-scroll-body flex-1 p-4 sm:p-3.5 space-y-2.5'}>
         {statusMessage && (
           <div className="p-3.5 rounded-2xl bg-[var(--feedback-info-bg)] text-xs font-bold text-[var(--feedback-info-fg)] flex items-center justify-between gap-2 shadow-2xs">
             <span className="break-words">{statusMessage}</span>
@@ -992,7 +992,7 @@ export const AdminArrastePdfsModal: React.FC<AdminArrastePdfsModalProps> = ({
           onDragLeave={handleDragLeave}
           onDrop={handleDrop}
           onClick={() => fileInputRef.current?.click()}
-          className={`rounded-3xl p-6 sm:p-8 text-center cursor-pointer transition-all duration-200 ${
+          className={`rounded-3xl p-3.5 sm:p-8 text-center cursor-pointer transition-all duration-200 ${
             isDragging
               ? 'bg-[var(--action-primary-soft)] scale-[0.99] shadow-[var(--shadow-elevated)]'
               : 'bg-[var(--surface-sunken)] hover:bg-[var(--surface-elevated)] shadow-[var(--shadow-card)]'
@@ -1438,7 +1438,7 @@ export const AdminArrastePdfsModal: React.FC<AdminArrastePdfsModalProps> = ({
                   </button>
                 ))}
                 {pickerResults.length === 0 && (
-                  <p className="p-6 text-center text-xs font-medium text-[var(--text-muted)]">Nenhum estudante encontrado.</p>
+                  <p className="p-3.5 text-center text-xs font-medium text-[var(--text-muted)]">Nenhum estudante encontrado.</p>
                 )}
               </div>
             </div>

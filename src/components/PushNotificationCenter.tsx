@@ -490,7 +490,7 @@ export const PushNotificationCenter: React.FC<PushNotificationCenterProps> = ({
 
         {/* Central de Notificações Frosted Semi-Glass */}
         {isOpen && (
-          <div className="animate-apple-pop fixed sm:absolute right-3 sm:right-0 top-[68px] sm:top-auto sm:mt-2.5 w-[calc(100vw-24px)] max-w-[420px] max-h-[calc(100dvh-9.5rem)] overflow-y-auto glass-surface-strong rounded-[26px] shadow-[var(--shadow-modal)] p-4 sm:p-5 z-[var(--z-dropdown)] space-y-3.5">
+          <div className="animate-apple-pop fixed sm:absolute right-3 sm:right-0 top-[68px] sm:top-auto sm:mt-2.5 w-[calc(100vw-24px)] max-w-[420px] max-h-[calc(100dvh-9.5rem)] overflow-y-auto glass-surface-strong rounded-[26px] shadow-[var(--shadow-modal)] p-4 sm:p-3.5 z-[var(--z-dropdown)] space-y-3.5">
             {/* Cabeçalho Enxuto */}
             <div className="flex items-center justify-between gap-2 min-w-0">
               <div className="min-w-0">

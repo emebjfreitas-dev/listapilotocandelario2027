@@ -432,7 +432,7 @@ export const StudentAvatar: React.FC<StudentAvatarProps> = ({
               e.stopPropagation();
               setIsLightboxOpen(false);
             }}
-            className="fixed inset-0 z-[140] bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 animate-backdrop-in"
+            className="fixed inset-0 z-[140] bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-3.5 animate-backdrop-in"
             role="dialog"
             aria-modal="true"
             aria-label={`Foto ampliada de ${effectiveName}`}

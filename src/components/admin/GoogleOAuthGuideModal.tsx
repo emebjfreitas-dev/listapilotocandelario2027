@@ -92,7 +92,7 @@ export const GoogleOAuthGuideModal: React.FC<GoogleOAuthGuideModalProps> = ({
   return (
     <ModalPortal onClose={onClose}>
       <div
-        className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-5 overflow-hidden bg-slate-950/40 backdrop-blur-xs animate-backdrop-in"
+        className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-3.5 overflow-hidden bg-slate-950/40 backdrop-blur-xs animate-backdrop-in"
         onClick={onClose}
       >
         <div
@@ -132,7 +132,7 @@ export const GoogleOAuthGuideModal: React.FC<GoogleOAuthGuideModalProps> = ({
           </div>
 
           {/* Body */}
-          <div className="modal-scroll-body flex-1 p-5 sm:p-6 space-y-5 overflow-y-auto">
+          <div className="modal-scroll-body flex-1 p-3.5 sm:p-3.5 space-y-5 overflow-y-auto">
             {/* Status Card */}
             <div className="p-4.5 rounded-2xl bg-[var(--surface-sunken)] space-y-3.5">
               <div className="flex flex-wrap items-center justify-between gap-2">

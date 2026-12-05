@@ -835,13 +835,13 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
         )}
 
         {/* Main Organic & Visual Profile Layout */}
-        <div className="modal-scroll-body flex-1 p-4 sm:p-7 space-y-6">
+        <div className="modal-scroll-body flex-1 p-4 sm:p-7 space-y-3">
           {/* BANNER DE ALERTA NO TOPO DA GRADE DE DADOS — EXCEDEU 3 FALTAS CONSECUTIVAS */}
           {exceedsThreeConsecutive && (
             <div
               role="status"
               aria-live="polite"
-              className="rounded-3xl p-5 bg-[var(--feedback-danger-bg)] shadow-sm flex flex-col gap-3.5 animate-gentle-fade"
+              className="rounded-3xl p-3.5 bg-[var(--feedback-danger-bg)] shadow-sm flex flex-col gap-3.5 animate-gentle-fade"
             >
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
                 <div className="flex items-start gap-3 min-w-0">
@@ -966,7 +966,7 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
             </div>
           )}
 
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-3.5 items-stretch">
             {/* COLUNA ESQUERDA (5 cols): RETRATO GIGANTE DO ESTUDANTE */}
             <div className="md:col-span-5 flex flex-col">
               <input
@@ -1053,9 +1053,9 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
             </div>
 
             {/* COLUNA DIREITA (7 cols): COMPOSIÇÃO ORGÂNICA E VISUAL */}
-            <div className="md:col-span-7 flex flex-col justify-between space-y-4 min-w-0">
+            <div className="md:col-span-7 flex flex-col justify-between space-y-2.5 min-w-0">
               {/* 1. Identidade Principal + Pílulas Numéricas Ultra-Legíveis */}
-              <div className="bg-[var(--surface-base)] rounded-[24px] p-5 shadow-xs space-y-4 min-w-0">
+              <div className="bg-[var(--surface-base)] rounded-[24px] p-3.5 shadow-xs space-y-2.5 min-w-0">
                 <div className="flex flex-wrap items-center justify-between gap-2 min-w-0">
                   <div className="flex flex-wrap items-center gap-1.5 min-w-0">
                     <span className="px-3 py-1 rounded-full bg-[var(--status-present-bg)] text-[var(--status-present-fg)] font-bold text-xs uppercase tracking-wider">
@@ -1293,7 +1293,7 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
               )}
 
               {/* 3. Cartão Orgânico da Família, WhatsApp e Endereço */}
-              <div className="bg-[var(--surface-base)] rounded-[24px] p-5 shadow-xs space-y-4">
+              <div className="bg-[var(--surface-base)] rounded-[24px] p-3.5 shadow-xs space-y-2.5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   {(() => {
                     const g1 = resolveGuardianRelationshipInfo(
@@ -1411,7 +1411,7 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
           </div>
 
           {/* FICHA CADASTRAL COMPLETA */}
-          <section className="bg-[var(--surface-base)] rounded-3xl p-4 sm:p-6 shadow-xs space-y-4 min-w-0">
+          <section className="bg-[var(--surface-base)] rounded-3xl p-4 sm:p-3.5 shadow-xs space-y-2.5 min-w-0">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 min-w-0">
               <div className="flex items-center gap-2.5 min-w-0">
                 <div className="w-8 h-8 rounded-xl bg-[var(--action-primary)] text-[var(--text-on-primary)] flex items-center justify-center shrink-0 shadow-xs">

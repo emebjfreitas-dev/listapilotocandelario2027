@@ -329,7 +329,7 @@ export const QuadroAvisosDirecao: React.FC<QuadroAvisosDirecaoProps> = ({
       noPadding
       id="quadro-avisos-direcao"
       aria-label="Quadro de Avisos da Direção"
-      className="p-5 sm:p-6 space-y-4 min-w-0"
+      className="p-3.5 sm:p-3.5 space-y-2.5 min-w-0"
     >
       {/* Cabeçalho do Quadro */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 min-w-0">

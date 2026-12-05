@@ -142,8 +142,8 @@ export const AdminContasAcessoTab: React.FC<AdminContasAcessoTabProps> = ({
   onFeedback,
 }) => {
   return (
-    <div className="space-y-4">
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-5 space-y-4">
+    <div className="space-y-2.5">
+      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
         <div className="space-y-3">
           <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-2.5">
             <div className="relative flex-1">

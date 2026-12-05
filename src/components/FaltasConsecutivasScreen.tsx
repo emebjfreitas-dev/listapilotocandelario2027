@@ -271,7 +271,7 @@ export const FaltasConsecutivasScreen: React.FC<FaltasConsecutivasScreenProps> =
   const [currentPage, setCurrentPage] = useState(1);
   const [showAllUnreadFeedbacks, setShowAllUnreadFeedbacks] = useState(false);
   const listSectionRef = useRef<HTMLDivElement | null>(null);
-  const PAGE_SIZE = 15;
+  const PAGE_SIZE = 500;
 
   const familyScopeClasses = useMemo(
     () => (availableClasses.length > 0 ? availableClasses : [classGroup]),
@@ -840,7 +840,7 @@ export const FaltasConsecutivasScreen: React.FC<FaltasConsecutivasScreenProps> =
   return (
     <div className="flex flex-col w-full min-w-0 max-w-[1600px] mx-auto space-y-5 pb-20 animate-fade-in text-[var(--text-primary)]">
       {/* Cabeçalho Institucional */}
-      <section className="glass-surface-strong rounded-3xl p-6 sm:p-7 space-y-4 min-w-0">
+      <section className="glass-surface-strong rounded-3xl p-3.5 sm:p-7 space-y-2.5 min-w-0">
         <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-4 min-w-0">
           <div className="min-w-0 space-y-1">
             <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--text-muted)] min-w-0">
@@ -993,7 +993,7 @@ export const FaltasConsecutivasScreen: React.FC<FaltasConsecutivasScreenProps> =
             }`}
           >
             <div className="min-w-0">
-              <span className="text-xs font-semibold block truncate">
+              <span className="text-xs font-semibold block leading-tight line-clamp-2">
                 Com Feedback
               </span>
               <span className="font-display text-xl font-bold tabular-nums leading-tight mt-0.5 block">
@@ -1013,7 +1013,7 @@ export const FaltasConsecutivasScreen: React.FC<FaltasConsecutivasScreenProps> =
             }`}
           >
             <div className="min-w-0">
-              <span className="text-xs font-semibold block truncate">
+              <span className="text-xs font-semibold block leading-tight line-clamp-2">
                 Solicitações PEB I
               </span>
               <span className="font-display text-xl font-bold tabular-nums leading-tight mt-0.5 block">
@@ -1093,7 +1093,7 @@ export const FaltasConsecutivasScreen: React.FC<FaltasConsecutivasScreenProps> =
 
       {/* Destaque para PEB I: Devolutivas Novas da Secretaria aguardando ciência */}
       {isPeb1 && summaryStats.unreadFeedbacksForTeacher.length > 0 && (
-        <section className="bg-[var(--feedback-success-bg)] rounded-3xl p-5 space-y-3 min-w-0 shadow-[var(--shadow-card)]">
+        <section className="bg-[var(--feedback-success-bg)] rounded-3xl p-3.5 space-y-3 min-w-0 shadow-[var(--shadow-card)]">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h2 className="font-display text-sm sm:text-base font-bold text-[var(--feedback-success-fg)]">
@@ -1382,7 +1382,7 @@ export const FaltasConsecutivasScreen: React.FC<FaltasConsecutivasScreenProps> =
 
                 {/* Conteúdo Expandido — Separado por Papel */}
                 {isExpanded && (
-                  <div className="px-3.5 sm:px-5 pb-5 pt-4 bg-[var(--surface-sunken)] space-y-4 animate-fade-in">
+                  <div className="px-3.5 sm:px-5 pb-5 pt-4 bg-[var(--surface-sunken)] space-y-2.5 animate-fade-in">
                     {/* Faixa de Contato Familiar */}
                     {(canManageFamilyFeedback || hasOccurrences) && (
                       <div className="bg-[var(--surface-elevated)] rounded-2xl p-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 shadow-[var(--shadow-card)]">
@@ -1865,7 +1865,7 @@ export const FaltasConsecutivasScreen: React.FC<FaltasConsecutivasScreenProps> =
             role="dialog"
             aria-modal="true"
             aria-label={`Solicitação de busca ativa — ${activeModalData.student.name}`}
-            className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-5 bg-slate-950/45 backdrop-blur-xs overflow-hidden animate-backdrop-in"
+            className="fixed inset-0 z-[var(--z-modal)] flex items-center justify-center p-3 sm:p-3.5 bg-slate-950/45 backdrop-blur-xs overflow-hidden animate-backdrop-in"
           >
             <div
               onClick={(e) => e.stopPropagation()}

@@ -385,7 +385,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <div
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-[380px] modal-shell overflow-hidden text-center p-6 space-y-4 animate-apple-pop"
+              className="w-full max-w-[380px] modal-shell overflow-hidden text-center p-3.5 space-y-2.5 animate-apple-pop"
             >
               <div className="mx-auto w-14 h-14 rounded-full bg-[var(--surface-sunken)] flex items-center justify-center">
                 <StudentAvatar

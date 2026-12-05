@@ -322,7 +322,7 @@ export const AtualizarDadosJsonModal: React.FC<AtualizarDadosJsonModalProps> = (
       </div>
 
       {/* Body */}
-      <div className={embedded ? 'p-5 sm:p-6 space-y-5 min-w-0' : 'modal-scroll-body flex-1 p-5 sm:p-6 space-y-5 min-w-0'}>
+      <div className={embedded ? 'p-3.5 sm:p-3.5 space-y-5 min-w-0' : 'modal-scroll-body flex-1 p-3.5 sm:p-3.5 space-y-5 min-w-0'}>
           {/* Alerta de Feedback de Sucesso */}
           {feedbackSuccess && (
           <div
@@ -383,7 +383,7 @@ export const AtualizarDadosJsonModal: React.FC<AtualizarDadosJsonModalProps> = (
             onDragLeave={handleDragLeave}
             onDrop={handleDrop}
             onClick={() => fileInputRef.current?.click()}
-            className={`rounded-2xl p-6 sm:p-8 text-center transition-all cursor-pointer flex flex-col items-center justify-center gap-3 select-none ${
+            className={`rounded-2xl p-3.5 sm:p-8 text-center transition-all cursor-pointer flex flex-col items-center justify-center gap-3 select-none ${
               isDragging
                 ? 'bg-[var(--action-primary-soft)] shadow-[var(--shadow-elevated)] scale-[1.01]'
                 : 'bg-[var(--surface-sunken)] hover:bg-[var(--surface-hover)]'

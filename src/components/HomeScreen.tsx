@@ -403,9 +403,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     formattedGreetingName.trim().toLowerCase() !== roleLabel.trim().toLowerCase();
 
   return (
-    <div className="flex flex-col w-full min-w-0 max-w-[1600px] mx-auto space-y-6 pb-20 text-[var(--text-primary)] animate-gentle-fade">
+    <div className="flex flex-col w-full min-w-0 max-w-[1600px] mx-auto space-y-3 pb-20 text-[var(--text-primary)] animate-gentle-fade">
       {/* 1. CABEÇALHO INSTITUCIONAL SEMI-GLASS + INDICADORES ESSENCIAIS */}
-      <Card variant="glass" containerQuery className="p-6 sm:p-8 space-y-6">
+      <Card variant="glass" containerQuery className="p-3.5 sm:p-8 space-y-3">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
           <div className="space-y-1.5 min-w-0 flex-1">
             <p className="text-xs sm:text-[13px] font-semibold text-[var(--text-muted)] tracking-tight text-balance break-words flex items-center gap-1.5 uppercase">
@@ -478,7 +478,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
          {/* Faixa Unificada de KPIs Semi-Glass */}
          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 min-w-0 items-stretch">
-           <div className="p-4 sm:p-5 rounded-2xl glass-tile shadow-[var(--shadow-card)] min-w-0 flex flex-col justify-between h-full">
+           <div className="p-4 sm:p-3.5 rounded-2xl glass-tile shadow-[var(--shadow-card)] min-w-0 flex flex-col justify-between h-full">
              <div className="flex items-start justify-between gap-2">
                <span className="text-xs sm:text-[13px] font-semibold text-[var(--text-muted)] leading-snug">
                  Estudantes Ativos
@@ -503,7 +503,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                  triggerMenuHaptic('light');
                  onNavigateToScreen('detalhes');
                }}
-               className="text-left p-4 sm:p-5 rounded-2xl glass-tile card-interactive shadow-[var(--shadow-card)] cursor-pointer min-w-0 flex flex-col justify-between h-full"
+               className="text-left p-4 sm:p-3.5 rounded-2xl glass-tile card-interactive shadow-[var(--shadow-card)] cursor-pointer min-w-0 flex flex-col justify-between h-full"
              >
                <div className="flex items-start justify-between gap-2 w-full">
                  <span className="text-xs sm:text-[13px] font-semibold text-[var(--text-muted)] leading-snug">
@@ -528,7 +528,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                  triggerMenuHaptic('light');
                  onNavigateToScreen('turmas');
                }}
-               className="text-left p-4 sm:p-5 rounded-2xl glass-tile card-interactive shadow-[var(--shadow-card)] cursor-pointer min-w-0 flex flex-col justify-between h-full"
+               className="text-left p-4 sm:p-3.5 rounded-2xl glass-tile card-interactive shadow-[var(--shadow-card)] cursor-pointer min-w-0 flex flex-col justify-between h-full"
              >
                <div className="flex items-start justify-between gap-2 w-full">
                  <span className="text-xs sm:text-[13px] font-semibold text-[var(--text-muted)] leading-snug">
@@ -547,7 +547,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
              </motion.button>
            )}
 
-           <div className="p-4 sm:p-5 rounded-2xl glass-tile shadow-[var(--shadow-card)] min-w-0 flex flex-col justify-between h-full">
+           <div className="p-4 sm:p-3.5 rounded-2xl glass-tile shadow-[var(--shadow-card)] min-w-0 flex flex-col justify-between h-full">
              <div className="flex items-start justify-between gap-2">
                <span className="text-xs sm:text-[13px] font-semibold text-[var(--text-muted)] leading-snug">
                  Presença Média
@@ -569,7 +569,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                triggerMenuHaptic('light');
                onNavigateToScreen('faltas_consecutivas');
              }}
-             className="text-left p-4 sm:p-5 rounded-2xl glass-tile card-interactive shadow-[var(--shadow-card)] cursor-pointer min-w-0 flex flex-col justify-between h-full"
+             className="text-left p-4 sm:p-3.5 rounded-2xl glass-tile card-interactive shadow-[var(--shadow-card)] cursor-pointer min-w-0 flex flex-col justify-between h-full"
            >
              <div className="flex items-start justify-between gap-2 w-full">
                <span className="text-xs sm:text-[13px] font-semibold text-[var(--text-muted)] leading-snug">
@@ -588,7 +588,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
              </span>
            </motion.button>
 
-           <div className="p-4 sm:p-5 rounded-2xl glass-tile shadow-[var(--shadow-card)] col-span-2 sm:col-span-1 min-w-0 flex flex-col justify-between h-full">
+           <div className="p-4 sm:p-3.5 rounded-2xl glass-tile shadow-[var(--shadow-card)] col-span-2 sm:col-span-1 min-w-0 flex flex-col justify-between h-full">
              <div className="flex items-start justify-between gap-2">
                <span className="text-xs sm:text-[13px] font-semibold text-[var(--text-muted)] leading-snug">
                  Referência
@@ -650,7 +650,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             <div
               role="region"
               aria-label="Resultados da pesquisa global"
-              className="rounded-2xl bg-[var(--surface-sunken)] p-4 space-y-4 min-w-0 animate-fade-in"
+              className="rounded-2xl bg-[var(--surface-sunken)] p-4 space-y-2.5 min-w-0 animate-fade-in"
             >
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-secondary)]">
                 <span className="font-semibold">
@@ -678,7 +678,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   onAction={() => setGlobalSearchQuery('')}
                 />
               ) : (
-                <div className="space-y-4 min-w-0">
+                <div className="space-y-2.5 min-w-0">
                   {globalSearchResults.classes.length > 0 && (
                     <div className="space-y-2 min-w-0">
                       <h3 className="text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
@@ -819,7 +819,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {missingFichasSummary.totalMissing > 0 && (
         <section
           aria-label="Aviso de Fichas Informativas Pendentes"
-          className="glass-surface rounded-3xl p-5 sm:p-6 space-y-4 min-w-0"
+          className="glass-surface rounded-3xl p-3.5 sm:p-3.5 space-y-2.5 min-w-0"
         >
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
             <div className="flex items-start gap-3.5 min-w-0 flex-1">
@@ -984,7 +984,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
       {/* 2. SELETOR DIRETO DE TURMAS */}
       {userRole !== 'usuario' && (
-      <section ref={classesSectionRef} className="glass-surface rounded-3xl p-5 sm:p-6 space-y-5 min-w-0 scroll-mt-24">
+      <section ref={classesSectionRef} className="glass-surface rounded-3xl p-3.5 sm:p-3.5 space-y-5 min-w-0 scroll-mt-24">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3.5 min-w-0">
           <div className="min-w-0">
             <h2 className="text-xl sm:text-2xl font-bold text-[var(--text-primary)] break-words">
@@ -1060,7 +1060,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   if (onSelectClassForDetails) onSelectClassForDetails(cls);
                   else onNavigateToScreen('detalhes');
                 }}
-                className="@container w-full min-w-0 min-h-[122px] text-left glass-tile card-interactive shadow-[var(--shadow-card)] rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-2.5 cursor-pointer group transition-all"
+                className="@container w-full min-w-0 min-h-[122px] text-left glass-tile card-interactive shadow-[var(--shadow-card)] rounded-2xl p-4 sm:p-3.5 flex flex-col justify-between gap-2.5 cursor-pointer group transition-all"
               >
                 <div className="flex items-start justify-between gap-2 w-full min-w-0">
                   <div className="min-w-0 flex-1">
@@ -1123,7 +1123,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {/* 3. PRAZOS E BUSCA ATIVA */}
       <section
         id="central-comunicados"
-        className="glass-surface rounded-3xl p-5 sm:p-6 space-y-5 min-w-0"
+        className="glass-surface rounded-3xl p-3.5 sm:p-3.5 space-y-5 min-w-0"
       >
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3.5 min-w-0">
           <div className="min-w-0">

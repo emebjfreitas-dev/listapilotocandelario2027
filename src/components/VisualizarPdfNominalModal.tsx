@@ -733,14 +733,14 @@ export const VisualizarPdfNominalModal: React.FC<VisualizarPdfNominalModalProps>
       <ModalPortal onClose={onClose}>
         <div
           onClick={onClose}
-          className="fixed inset-0 z-[var(--z-modal)] overflow-hidden flex items-center justify-center p-3 sm:p-5 bg-slate-950/40 backdrop-blur-xs animate-backdrop-in"
+          className="fixed inset-0 z-[var(--z-modal)] overflow-hidden flex items-center justify-center p-3 sm:p-3.5 bg-slate-950/40 backdrop-blur-xs animate-backdrop-in"
         >
           <div
             role="dialog"
             aria-modal="true"
             aria-label={`Ficha informativa pendente — ${student.name}`}
             onClick={(e) => e.stopPropagation()}
-            className="modal-shell w-full max-w-lg rounded-3xl p-5 sm:p-6 space-y-4 max-h-[88dvh] modal-scroll-body animate-apple-pop"
+            className="modal-shell w-full max-w-lg rounded-3xl p-3.5 sm:p-3.5 space-y-2.5 max-h-[88dvh] modal-scroll-body animate-apple-pop"
           >
           <div className="flex items-start justify-between gap-3 pb-2">
             <div className="flex items-center gap-3.5 min-w-0">
@@ -998,12 +998,12 @@ export const VisualizarPdfNominalModal: React.FC<VisualizarPdfNominalModalProps>
               } bg-[var(--surface-elevated)] rounded-2xl overflow-hidden flex flex-col shadow-xs`}
             >
               {pdfLoading ? (
-                <div className="flex-1 flex flex-col items-center justify-center gap-3 text-[var(--text-muted)] p-6">
+                <div className="flex-1 flex flex-col items-center justify-center gap-3 text-[var(--text-muted)] p-3.5">
                   <Loader2 className="w-8 h-8 text-[var(--action-primary)] animate-spin" />
                   <span className="text-xs font-semibold">Carregando Ficha Informativa segura...</span>
                 </div>
               ) : pdfLoadError ? (
-                <div className="flex-1 flex flex-col items-center justify-center text-center p-6 space-y-3 max-w-md mx-auto">
+                <div className="flex-1 flex flex-col items-center justify-center text-center p-3.5 space-y-3 max-w-md mx-auto">
                   <AlertCircle className="w-9 h-9 text-[var(--feedback-danger-fg)]" strokeWidth={2} />
                   <p className="font-display text-sm font-bold text-[var(--text-primary)]">Não foi possível exibir o PDF</p>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">{pdfLoadError}</p>
@@ -1062,7 +1062,7 @@ export const VisualizarPdfNominalModal: React.FC<VisualizarPdfNominalModalProps>
                   />
                 </div>
               ) : (
-                <div className="flex-1 flex flex-col items-center justify-center text-center p-6 space-y-3 max-w-md mx-auto">
+                <div className="flex-1 flex flex-col items-center justify-center text-center p-3.5 space-y-3 max-w-md mx-auto">
                   <FileText className="w-9 h-9 text-[var(--action-primary)]" strokeWidth={1.8} />
                   <p className="font-display text-sm font-bold text-[var(--text-primary)]">
                     Autorize ou selecione o PDF para exibir aqui

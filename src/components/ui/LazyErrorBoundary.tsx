@@ -102,7 +102,7 @@ export class LazyErrorBoundary extends React.Component<
     const card = (
       <div
         role="alert"
-        className="w-full max-w-md mx-auto modal-shell text-[var(--text-primary)] p-6 sm:p-7 flex flex-col items-center text-center gap-4"
+        className="w-full max-w-md mx-auto modal-shell text-[var(--text-primary)] p-3.5 sm:p-7 flex flex-col items-center text-center gap-4"
       >
         <div className="w-12 h-12 rounded-2xl bg-[var(--feedback-warning-bg)] text-[var(--feedback-warning-fg)] flex items-center justify-center shrink-0">
           <AlertTriangle className="w-6 h-6" aria-hidden="true" />
