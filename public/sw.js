@@ -7,6 +7,6 @@ self.addEventListener('fetch', e => {
     fetch(e.request).then(r => {
       if (r.ok) { const c = r.clone(); caches.open('v1').then(k => k.put(e.request, c)); }
       return r;
-    }).catch(() => caches.match(e.request).then(r => r || caches.match('/')))
+    }).catch(() => caches.match(e.request).then(r => r || caches.match(self.registration.scope)))
   );
 });
