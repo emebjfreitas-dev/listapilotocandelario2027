@@ -375,7 +375,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({
                           {unifiedPendingCount} pendência(s) na fila
                         </span>
                         <span className="text-[11px] opacity-85 block">
-                          Dados salvos neste dispositivo • Toque em qualquer ação para reenviar
+                          Toque aqui para ver o detalhe, reenviar ou limpar a fila
                         </span>
                       </div>
                     </div>
