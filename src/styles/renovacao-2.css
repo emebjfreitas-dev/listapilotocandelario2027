@@ -1,0 +1,97 @@
+/* ==========================================================================
+   RENOVAÇÃO VISUAL 2027 — Rodada 2
+   Tipografia, ícones, navegação, tela inicial/gráficos e tabelas.
+   Só estilo: não altera lógica, rotas, dados nem nomes de classe.
+   Para reverter: remova o import em src/main.tsx.
+   ========================================================================== */
+
+/* ---------- Tipografia: família única (Geist) com fallback para as fontes atuais ---------- */
+@layer base {
+  :root {
+    --font-sans: "Geist", "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --font-display: "Geist", "Plus Jakarta Sans", "DM Sans", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+
+  html { font-feature-settings: "calt" 1, "kern" 1; }
+  h1, [data-critical-title="true"] { letter-spacing: -0.035em; }
+  h2, h3 { letter-spacing: -0.025em; }
+  .tabular-nums, table, td, th { font-variant-numeric: tabular-nums lining-nums; }
+
+  svg.lucide { stroke-width: 1.5px; }
+}
+
+/* ---------- Navegação: topo, menu lateral e barra inferior (sólidos, fio fino, sem blur) ---------- */
+header.fixed,
+aside[aria-label="Menu Lateral de Navegação"],
+nav[aria-label="Barra de Navegação Inferior"] {
+  background-color: var(--surface-base);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+header.fixed {
+  box-shadow: 0 1px 0 var(--hairline, rgba(20, 23, 31, 0.08));
+}
+aside[aria-label="Menu Lateral de Navegação"] {
+  box-shadow: 1px 0 0 var(--hairline, rgba(20, 23, 31, 0.08));
+}
+nav[aria-label="Barra de Navegação Inferior"] {
+  box-shadow: 0 -1px 0 var(--hairline, rgba(20, 23, 31, 0.08));
+}
+aside[aria-label="Menu Lateral de Navegação"] nav p {
+  letter-spacing: 0.06em;
+}
+nav[aria-label="Barra de Navegação Inferior"] span {
+  letter-spacing: 0;
+}
+
+/* ---------- Tela inicial: números grandes mais firmes, cartões de métricas ---------- */
+[class*="sm:text-[28px]"] {
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* ---------- Gráficos (Recharts): grade leve, eixos discretos, tooltip limpo ---------- */
+.recharts-cartesian-grid line {
+  stroke: var(--hairline, rgba(20, 23, 31, 0.08));
+  stroke-dasharray: 2 5;
+}
+.recharts-cartesian-axis-line,
+.recharts-cartesian-axis-tick-line {
+  stroke: transparent;
+}
+.recharts-cartesian-axis-tick-value,
+.recharts-legend-item-text {
+  fill: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.recharts-default-tooltip {
+  border: 0 !important;
+  border-radius: 14px !important;
+  background-color: var(--surface-base) !important;
+  box-shadow: 0 0 0 1px var(--hairline, rgba(20, 23, 31, 0.08)), var(--shadow-elevated) !important;
+  font-family: var(--font-sans) !important;
+}
+.recharts-tooltip-cursor {
+  fill: var(--action-primary-soft);
+  stroke: none;
+}
+
+/* ---------- Tabelas e listas: cabeçalho calmo, linhas com destaque sem apagar cores de status ---------- */
+thead th {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+tbody tr {
+  transition: box-shadow 140ms ease;
+}
+tbody tr:hover > td {
+  box-shadow: inset 0 0 0 999px rgba(35, 64, 200, 0.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  tbody tr { transition: none; }
+}

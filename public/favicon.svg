@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Lista Piloto">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A84FF"/><stop offset="1" stop-color="#063BBA"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E8EEF9"/></linearGradient>
+  <linearGradient id="check" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30D158"/><stop offset="1" stop-color="#0A9F47"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#001B55" flood-opacity=".28"/></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<path d="M151 90h177l54 54v246a32 32 0 0 1-32 32H151a32 32 0 0 1-32-32V122a32 32 0 0 1 32-32Z" fill="url(#paper)" filter="url(#shadow)"/>
+<path d="M328 90v54h54" fill="#D6E1F2"/>
+<rect x="178" y="179" width="151" height="126" rx="18" fill="#F7FAFF" stroke="#1479ED" stroke-width="14"/>
+<g fill="#1479ED"><circle cx="204" cy="211" r="9"/><rect x="228" y="202" width="76" height="18" rx="9"/><circle cx="204" cy="252" r="9"/><rect x="228" y="243" width="76" height="18" rx="9"/><circle cx="204" cy="293" r="9"/><rect x="228" y="284" width="76" height="18" rx="9"/></g>
+<circle cx="342" cy="332" r="62" fill="url(#check)" filter="url(#shadow)"/>
+<path d="m311 331 22 22 42-46" fill="none" stroke="#FFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

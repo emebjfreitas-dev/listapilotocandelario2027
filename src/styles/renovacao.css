@@ -1,0 +1,215 @@
+/* ==========================================================================
+   RENOVAÇÃO VISUAL 2027 — "Candelário Minimal" (Refino Estético)
+   Camada de tokens e superfícies: preserva rotas, dados e html.high-contrast.
+   ========================================================================== */
+
+@layer base {
+  :root {
+    --color-jundiai-50: oklch(0.975 0.012 264);
+    --color-jundiai-100: oklch(0.940 0.030 264);
+    --color-jundiai-200: oklch(0.880 0.060 264);
+    --color-jundiai-300: oklch(0.790 0.110 264);
+    --color-jundiai-400: oklch(0.680 0.170 264);
+    --color-jundiai-500: oklch(0.580 0.200 264);
+    --color-jundiai-600: oklch(0.500 0.200 265);
+    --color-jundiai-700: oklch(0.430 0.170 266);
+    --color-jundiai-800: oklch(0.350 0.130 267);
+    --color-jundiai-900: oklch(0.270 0.090 268);
+
+    --color-stone-50: oklch(0.985 0.002 95);
+    --color-stone-100: oklch(0.968 0.003 95);
+    --color-stone-200: oklch(0.925 0.004 95);
+    --color-stone-300: oklch(0.868 0.006 250);
+    --color-stone-400: oklch(0.720 0.010 255);
+    --color-stone-500: oklch(0.560 0.014 258);
+    --color-stone-600: oklch(0.450 0.018 260);
+    --color-stone-700: oklch(0.360 0.020 262);
+    --color-stone-800: oklch(0.270 0.022 264);
+    --color-stone-900: oklch(0.195 0.020 266);
+
+    --radius-card: 1.25rem;
+    --radius-modal: 1.75rem;
+    --radius-control: 0.875rem;
+
+    --hairline: rgba(20, 23, 31, 0.08);
+    --hairline-strong: rgba(20, 23, 31, 0.14);
+    --shadow-card: 0 1px 2px rgba(20, 23, 31, 0.04), 0 6px 18px -8px rgba(20, 23, 31, 0.07);
+    --shadow-elevated: 0 2px 6px rgba(20, 23, 31, 0.04), 0 16px 36px -14px rgba(20, 23, 31, 0.15);
+    --shadow-modal: 0 6px 14px rgba(20, 23, 31, 0.06), 0 34px 76px -18px rgba(20, 23, 31, 0.26);
+
+    --surface-canvas: #F6F6F3;
+    --surface-base: #FFFFFF;
+    --surface-elevated: #FFFFFF;
+    --surface-sunken: #EEEEEA;
+    --surface-hover: #F2F2EE;
+    --surface-glass: #FFFFFF;
+    --surface-glass-strong: #FFFFFF;
+    --surface-glass-elevated: #FFFFFF;
+
+    --text-primary: #14171F;
+    --text-secondary: #343A4A;
+    --text-muted: #5B6070;
+
+    --action-primary: #2340C8;
+    --action-primary-hover: #1B33A3;
+    --action-primary-soft: rgba(35, 64, 200, 0.09);
+    --action-primary-text: #2340C8;
+    --focus-ring: #2340C8;
+
+    --feedback-info-bg: #EAEEFC;
+    --feedback-info-fg: #1B33A3;
+
+    --status-purple-bg: #4B4FA8;
+
+    --canvas-gradient:
+      radial-gradient(960px 480px at 50% -12%, rgba(35, 64, 200, 0.06), transparent 72%);
+  }
+
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+  input:not([type="checkbox"]):not([type="radio"]):focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--action-primary-soft), 0 0 0 1px var(--action-primary);
+  }
+
+  h1, h2, h3, [data-critical-title="true"] {
+    letter-spacing: -0.03em;
+    font-weight: 700;
+  }
+
+  ::selection {
+    background: var(--action-primary-soft);
+    color: var(--text-primary);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(20, 23, 31, 0.20);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(20, 23, 31, 0.32);
+  }
+}
+
+@layer components {
+  .glass-surface,
+  .glass-surface-strong,
+  .glass-elevated,
+  .glass-tile,
+  .apple-retina-card,
+  .apple-retina-elevated {
+    background-color: var(--surface-base);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-radius: var(--radius-card);
+    box-shadow: 0 0 0 1px var(--hairline), var(--shadow-card);
+    transition: box-shadow 160ms ease, transform 160ms ease, background-color 160ms ease;
+  }
+
+  .glass-elevated,
+  .apple-retina-elevated {
+    box-shadow: 0 0 0 1px var(--hairline-strong), var(--shadow-elevated);
+  }
+
+  .glass-tile:hover,
+  .card-interactive:hover {
+    background-color: var(--surface-base);
+    box-shadow: 0 0 0 1px var(--action-primary-soft), 0 0 0 1px var(--hairline-strong), var(--shadow-elevated);
+  }
+
+  .card-interactive:hover {
+    transform: translate3d(0, -1px, 0);
+  }
+
+  .modal-shell {
+    background-color: var(--surface-base);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-radius: var(--radius-modal);
+    box-shadow: 0 0 0 1px var(--hairline-strong), var(--shadow-modal);
+  }
+
+  .modal-header-surface,
+  .modal-footer-surface {
+    background-color: var(--surface-base);
+    box-shadow: inset 0 -1px 0 var(--hairline);
+  }
+  .modal-footer-surface {
+    box-shadow: inset 0 1px 0 var(--hairline);
+  }
+
+  .glass-table-row {
+    transition: background-color 140ms ease;
+  }
+  .glass-table-row:nth-child(even) {
+    background-color: var(--surface-hover);
+  }
+  .glass-table-row:hover {
+    background-color: var(--surface-sunken);
+  }
+
+  .ios-segmented {
+    background: var(--surface-sunken);
+    border-radius: var(--radius-control);
+    box-shadow: inset 0 0 0 1px var(--hairline);
+  }
+  .ios-segmented-item-active-light {
+    border-radius: calc(var(--radius-control) - 2px);
+    box-shadow: 0 0 0 1px var(--hairline), var(--shadow-card);
+  }
+
+  .tag-status-success, .badge-status-success, .status-tag-success, .tag-success,
+  .tag-status-warning, .badge-status-warning, .status-tag-warning, .tag-warning,
+  .tag-status-danger, .badge-status-danger, .tag-status-critical, .status-tag-danger,
+  .status-tag-critical, .tag-danger,
+  .tag-status-info, .badge-status-info, .status-tag-info, .tag-info,
+  .tag-status-purple, .badge-status-purple, .tag-purple,
+  .tag-status-neutral, .badge-status-neutral, .tag-neutral {
+    border-radius: 9999px;
+    letter-spacing: 0.01em;
+    font-weight: 600;
+  }
+}
+
+html.high-contrast .glass-surface,
+html.high-contrast .glass-surface-strong,
+html.high-contrast .glass-elevated,
+html.high-contrast .glass-tile,
+html.high-contrast .modal-shell,
+html.high-contrast .apple-retina-card,
+html.high-contrast .apple-retina-elevated {
+  box-shadow: none;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-surface,
+  .glass-surface-strong,
+  .glass-elevated,
+  .glass-tile,
+  .apple-retina-card,
+  .apple-retina-elevated,
+  .card-interactive,
+  .glass-table-row {
+    transition: none;
+  }
+  .card-interactive:hover { transform: none; }
+}
