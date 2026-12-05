@@ -757,7 +757,7 @@ const requestAccessTokenViaGisPopup = async (
 }> => {
   const clientId = (firebaseConfig as { oAuthClientId?: string }).oAuthClientId;
   const userEmail = (hintEmail || auth.currentUser?.email || '').trim();
-  if (!clientId) {
+  if (!clientId || promptOverride === 'none') {
     return { success: false, accessToken: '', userEmail };
   }
   const loaded = await loadGoogleIdentityServicesScript();
