@@ -83,3 +83,4 @@ if ('serviceWorker' in navigator && typeof window !== 'undefined') {
 }
 
 import './melhorias-ui.css';
+import './extras-ui';
