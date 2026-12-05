@@ -963,7 +963,7 @@ export const WorkspaceBrowserModal: React.FC<WorkspaceBrowserModalProps> = ({
                         <div className="flex-1 bg-[var(--surface-elevated)] rounded-xl p-2 flex flex-col min-h-[280px] overflow-hidden">
                           {filePreview.mimeType.startsWith('image/') ? (
                             <div className="flex-1 flex items-center justify-center bg-[var(--surface-sunken)] rounded-lg p-2 overflow-auto">
-                              <img
+                              <img loading="lazy" decoding="async"
                                 src={filePreview.objectUrl}
                                 alt={selectedFile.name}
                                 className="max-w-full max-h-[420px] object-contain rounded-lg"

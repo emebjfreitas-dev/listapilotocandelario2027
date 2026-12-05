@@ -84,3 +84,13 @@ if ('serviceWorker' in navigator && typeof window !== 'undefined') {
 
 import './melhorias-ui.css';
 import './extras-ui';
+
+
+if (typeof window !== 'undefined') {
+  document.addEventListener('click', (e) => {
+    const target = e.target as HTMLElement | null;
+    if (target?.closest('button') && typeof navigator !== 'undefined' && 'vibrate' in navigator) {
+      navigator.vibrate(8);
+    }
+  }, { passive: true });
+}

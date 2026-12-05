@@ -420,7 +420,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
       {/* Galeria alternada com dissolução esmaecida contínua */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-slate-900">
         {safePrevIndex !== null && (
-          <img
+          <img loading="lazy" decoding="async"
             key={`prev-${availableGallery[safePrevIndex]}`}
             src={availableGallery[safePrevIndex]}
             alt=""
@@ -450,7 +450,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
       {/* Card Institucional Contemporâneo */}
       <div className="relative z-10 w-full max-w-[404px] min-w-0 bg-[var(--surface-base)] rounded-[28px] shadow-[var(--shadow-modal)] px-7 py-9 sm:px-9 sm:py-10 flex flex-col items-center text-center animate-apple-pop">
         {/* Brasão Oficial de Jundiaí */}
-        <img
+        <img loading="lazy" decoding="async"
           src={APP_LOGO_URL}
           alt="Brasão de Jundiaí"
           referrerPolicy="no-referrer"

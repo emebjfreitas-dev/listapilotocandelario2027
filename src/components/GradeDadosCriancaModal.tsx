@@ -986,7 +986,7 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
               >
                 {hasPhoto ? (
                   <>
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={effectivePhotoUrl}
                       alt={draft.name}
                       onError={handlePortraitImgError}
@@ -1834,7 +1834,7 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
             onClick={(e) => e.stopPropagation()}
             className="relative max-w-2xl w-full flex flex-col items-center animate-apple-pop"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={effectivePhotoUrl}
               alt={draft.name}
               className="max-h-[78vh] w-auto rounded-3xl shadow-2xl object-contain"

@@ -596,7 +596,7 @@ export const PwaIconsHealthScanner: React.FC = () => {
             <div className="flex flex-col items-center gap-1.5 shrink-0">
               <div className="w-[68px] h-[68px] rounded-[16px] bg-white shadow-[var(--shadow-card)] overflow-hidden flex items-center justify-center p-1">
                 {iosIconItem?.previewUrl ? (
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={iosIconItem.previewUrl}
                     alt="Prévia Ícone iOS"
                     className="w-full h-full object-contain rounded-[12px]"
@@ -718,7 +718,7 @@ export const PwaIconsHealthScanner: React.FC = () => {
                 {/* Miniatura Visual */}
                 <div className="w-12 h-12 rounded-xl bg-[var(--surface-elevated)] shadow-xs shrink-0 flex items-center justify-center overflow-hidden p-1">
                   {item.previewUrl ? (
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={item.previewUrl}
                       alt={item.filename}
                       className="w-full h-full object-contain"

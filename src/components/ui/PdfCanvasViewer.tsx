@@ -392,7 +392,7 @@ export const PdfCanvasViewer: React.FC<PdfCanvasViewerProps> = ({
           </div>
         ) : imageObjectUrl ? (
           <div className="flex justify-center">
-            <img
+            <img loading="lazy" decoding="async"
               src={imageObjectUrl}
               alt={title}
               className="max-w-full rounded-xl shadow-[0_6px_20px_-8px_rgba(27,29,33,0.16)] bg-white"
