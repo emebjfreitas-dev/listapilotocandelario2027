@@ -43,3 +43,17 @@ article, li {
     width: 100% !important;
   }
 }
+
+
+/* === TIPOGRAFIA TABULAR, FOCO E SAFE-AREA IPHONE === */
+body, table, td, th, span, p, div {
+  font-variant-numeric: tabular-nums;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+  transition: box-shadow 0.15s ease;
+}
+nav[class*="fixed"], footer[class*="fixed"] {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
