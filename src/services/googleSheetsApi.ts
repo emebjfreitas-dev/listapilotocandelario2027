@@ -241,6 +241,7 @@ const TOKEN_DEFAULT_TTL_MS = 54 * 60 * 1000; // 54 minutes safety window before 
 
 const notifyDriveAuthUpdated = (hasValidToken: boolean): void => {
   if (typeof window === 'undefined') return;
+  if (hasValidToken) googleSheetsRateLimitCooldownUntilMs = 0;
   window.dispatchEvent(
     new CustomEvent('emeb-drive-auth-updated', { detail: { hasValidToken } })
   );
@@ -2016,7 +2017,7 @@ export const readAuthorizedUsersFromGoogleSheet = async (
         token
       );
       if (!res.ok) {
-        if (res.status === 429 || res.status === 403) {
+        if (res.status === 429 || (res.status === 403 && token)) {
           googleSheetsRateLimitCooldownUntilMs = Date.now() + 60000;
         }
         return cachedReadUsersResult?.users || null;
@@ -5268,7 +5269,9 @@ export const readClassesFromGoogleSheet = async (
     const rawMsg = String(errData?.error?.message || '');
     if (res.status === 429 || res.status === 403 || res.status === 401) {
       if (token) markDriveTokenExpiredOrForbidden(res.status);
-      googleSheetsRateLimitCooldownUntilMs = Date.now() + 60000;
+      if (token || res.status === 429) {
+        googleSheetsRateLimitCooldownUntilMs = Date.now() + 60000;
+      }
       if (cachedReadClassesResult && res.status === 429) {
         return cachedReadClassesResult.result;
       }

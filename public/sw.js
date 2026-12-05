@@ -1,6 +1,6 @@
 /* Service Worker Oficial — EMEB Joaquim Candelário de Freitas (PWA Offline & Web Push) */
-const SW_VERSION = 'candelario-pwa-v12';
-const CACHE_NAME = 'candelario-offline-v12';
+const SW_VERSION = 'candelario-pwa-v13';
+const CACHE_NAME = 'candelario-offline-v13';
 
 const MUTABLE_PRECACHE_ASSETS = [
   './',

@@ -538,7 +538,6 @@ export default function App() {
       return false;
     }
   });
-  const [isSidebarExpanded, setIsSidebarExpanded] = useState<boolean>(sidebarPinned);
   const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
   const [commandPaletteMode, setCommandPaletteMode] = useState<'all' | 'students'>('all');
 
@@ -2615,7 +2614,6 @@ export default function App() {
         groups={navConfig.sidebarGroups}
         pinned={sidebarPinned}
         onTogglePin={() => setSidebarPinned((prev) => !prev)}
-        onExpandedChange={setIsSidebarExpanded}
         onChangeScreen={(screen) => navigateToScreen(screen)}
         showQuickAttendance={userRole !== 'peb2'}
         onQuickAttendance={handleQuickAttendance}
@@ -2628,7 +2626,7 @@ export default function App() {
       {/* Main Content Area: Recua suavemente em sincronia com a expansão/recolhimento da Sidebar */}
       <div
         className={`w-full min-w-0 flex-1 flex flex-col transition-[padding-left] duration-200 ease-out ${
-          isSidebarExpanded ? 'lg:pl-[256px]' : 'lg:pl-[76px]'
+          sidebarPinned ? 'lg:pl-[256px]' : 'lg:pl-[76px]'
         }`}
       >
       <SafeAreaView

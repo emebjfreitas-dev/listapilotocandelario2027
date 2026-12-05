@@ -85,6 +85,10 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
     clearCollapseTimer();
     if (!pinned) {
       setIsAutoExpanded(false);
+      const active = document.activeElement as HTMLElement | null;
+      if (active && navRef.current?.contains(active) && !active.matches(':focus-visible')) {
+        active.blur();
+      }
     }
   };
 
@@ -121,7 +125,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
       onMouseLeave={handleMouseLeave}
       onFocusCapture={handleFocusCapture}
       onBlurCapture={handleBlurCapture}
-      className={`hidden lg:flex flex-col fixed top-16 left-0 bottom-0 z-[var(--z-sticky)] bg-[var(--surface-base)] transition-[width,box-shadow] duration-200 ease-out select-none ${
+      className={`hidden lg:flex flex-col fixed top-[calc(4rem+env(safe-area-inset-top,0px))] left-0 bottom-0 z-[var(--z-sticky)] bg-[var(--surface-base)] transition-[width,box-shadow] duration-200 ease-out select-none ${
         collapsed
           ? 'w-[76px] shadow-[var(--shadow-card)]'
           : !pinned
@@ -129,7 +133,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           : 'w-[256px] shadow-[var(--shadow-card)]'
       }`}
     >
-      <div className="flex-1 overflow-y-auto overflow-x-hidden px-3 py-4 space-y-5">
+      <div className="flex-1 overflow-y-auto overflow-x-hidden overscroll-contain px-3 py-4 space-y-5">
 
         {onOpenSearch && (
           <div>
@@ -225,7 +229,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
         </nav>
       </div>
 
-      <div className="p-3 space-y-2 bg-[var(--surface-sunken)]">
+      <div className="p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))] space-y-2 bg-[var(--surface-sunken)]">
         {!collapsed && (
           <div className="px-0.5">
             <SyncElapsedTimeBadge variant="subtle" className="w-full justify-start" />
