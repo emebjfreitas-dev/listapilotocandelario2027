@@ -12,3 +12,19 @@ html, body, button, a, input, select {
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
+
+
+/* === COMPORTAMENTO NATIVO PWA / IOS & ISOLAMENTO DE REFLOW === */
+html, body {
+  overscroll-behavior-y: contain;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+button, nav, [role="button"] {
+  -webkit-user-select: none;
+  user-select: none;
+}
+/* Evita que alterar 1 card de aluno force recalculo de layout na pagina inteira */
+article, li {
+  contain: layout style;
+}
