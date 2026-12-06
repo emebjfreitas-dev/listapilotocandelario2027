@@ -153,11 +153,11 @@ export function getStudentParentInfo(student: Student): StudentParentInfo {
 
   if (g1Info.shortRoleLabel === 'Mãe' && valid1) {
     mother = valid1;
-  } else if (g1Info.shortRoleLabel === 'Pai' && valid1) {
+  } else if (g1Info.shortRoleLabel === 'Filiação 1' && valid1) {
     father = valid1;
   }
 
-  if (g2Info.shortRoleLabel === 'Pai' && valid2) {
+  if (g2Info.shortRoleLabel === 'Filiação 2' && valid2) {
     father = valid2;
   } else if (g2Info.shortRoleLabel === 'Mãe' && valid2) {
     mother = valid2;
