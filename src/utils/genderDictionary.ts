@@ -623,7 +623,7 @@ export const resolveGuardianRelationshipInfo = (
     return {
       gender: fallbackGender,
       roleLabel: fallbackRole,
-      shortRoleLabel: slotDefault === 'filiacao2' ? 'Pai' : 'Mãe',
+      shortRoleLabel: slotDefault === 'filiacao2' ? 'Filiação 1' : 'Mãe',
       cleanName: 'Não informado',
       badgeText: `${fallbackRole}`,
       parentesco: fallbackRole,
@@ -683,7 +683,7 @@ export const resolveGuardianRelationshipInfo = (
       break;
     case 'parent':
     default:
-      shortRoleLabel = gender === 'F' ? 'Mãe' : 'Pai';
+      shortRoleLabel = gender === 'F' ? 'Mãe' : 'Filiação 2';
       roleLabel =
         slotDefault === 'filiacao1'
           ? `${shortRoleLabel} (Filiação 1)`
