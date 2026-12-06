@@ -1071,7 +1071,7 @@ export const GradeDadosCriancaModal: React.FC<GradeDadosCriancaModalProps> = ({
                               : 'bg-[var(--surface-sunken)] text-[var(--text-primary)]'
                           }`}
                         >
-                          {gInfo.estudanteTitle} · {gInfo.label} ({gInfo.code})
+                          {gInfo.estudanteTitle} ({gInfo.code})
                         </span>
                       );
                     })()}

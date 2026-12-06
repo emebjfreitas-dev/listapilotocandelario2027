@@ -528,7 +528,7 @@ export const getStudentGenderLabel = (
   shortLabel: 'F' | 'M';
   article: 'a' | 'o';
   estudanteTerm: 'a estudante' | 'o estudante';
-  estudanteTitle: 'Estudante (F)' | 'Estudante (M)';
+  estudanteTitle: 'Gênero Feminino' | 'Gênero Masculino';
   transferidoTerm: 'Transferida' | 'Transferido';
   remanejadoTerm: 'Remanejada' | 'Remanejado';
   matriculadoTerm: 'Matriculada' | 'Matriculado';
@@ -543,7 +543,7 @@ export const getStudentGenderLabel = (
       shortLabel: 'F',
       article: 'a',
       estudanteTerm: 'a estudante',
-      estudanteTitle: 'Estudante (F)',
+      estudanteTitle: 'Gênero Feminino',
       transferidoTerm: 'Transferida',
       remanejadoTerm: 'Remanejada',
       matriculadoTerm: 'Matriculada',
@@ -557,7 +557,7 @@ export const getStudentGenderLabel = (
     shortLabel: 'M',
     article: 'o',
     estudanteTerm: 'o estudante',
-    estudanteTitle: 'Estudante (M)',
+    estudanteTitle: 'Gênero Masculino',
     transferidoTerm: 'Transferido',
     remanejadoTerm: 'Remanejado',
     matriculadoTerm: 'Matriculado',
