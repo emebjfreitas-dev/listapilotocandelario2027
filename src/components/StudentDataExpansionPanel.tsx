@@ -231,7 +231,7 @@ export const StudentDataExpansionPanel: React.FC<StudentDataExpansionPanelProps>
   return (
     <div
       onClick={(e) => e.stopPropagation()}
-      className="mt-2 rounded-2xl bg-[var(--surface-sunken)] p-3.5 sm:p-4 space-y-3 text-[var(--text-primary)] animate-gentle-fade min-w-0 break-words"
+      className="mt-2 rounded-2xl bg-[var(--surface-sunken)] p-3.5 sm:p-3 space-y-3 text-[var(--text-primary)] animate-gentle-fade min-w-0 break-words"
     >
       {/* Barra Superior: Identificação (apenas quando fora de um card que já exibe foto/nome) + Ações Rápidas */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 min-w-0">
@@ -241,7 +241,7 @@ export const StudentDataExpansionPanel: React.FC<StudentDataExpansionPanelProps>
               student={student}
               size="md"
               onUploadPhotoClick={onOpenPhotoModal ? () => onOpenPhotoModal(student) : undefined}
-              className="w-14 h-14 text-base shadow-xs"
+              className="w-10 h-10 text-base shadow-xs"
             />
             <div className="min-w-0 flex-1 space-y-0.5">
               <h4 className="font-display font-bold text-[16px] sm:text-[17px] tracking-[-0.02em] text-[var(--text-primary)] leading-snug break-words min-w-0">
@@ -335,7 +335,7 @@ export const StudentDataExpansionPanel: React.FC<StudentDataExpansionPanelProps>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-stretch">
         {/* Coluna Esquerda: Frequência Consolidada */}
         <div className="lg:col-span-5 flex flex-col gap-2.5 min-w-0">
-          <div className="bg-[var(--surface-elevated)] rounded-2xl p-3.5 sm:p-4 space-y-3 shadow-[var(--shadow-card)] flex-1 flex flex-col justify-between">
+          <div className="bg-[var(--surface-elevated)] rounded-2xl p-3.5 sm:p-3 space-y-3 shadow-[var(--shadow-card)] flex-1 flex flex-col justify-between">
             <div className="space-y-2.5">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-baseline gap-2 flex-wrap">
@@ -471,7 +471,7 @@ export const StudentDataExpansionPanel: React.FC<StudentDataExpansionPanelProps>
         </div>
 
         {/* Coluna Direita: Família/Contato & Endereço/Apoios */}
-        <div className="lg:col-span-7 bg-[var(--surface-elevated)] rounded-2xl p-3.5 sm:p-4 space-y-3 shadow-[var(--shadow-card)] min-w-0 flex flex-col justify-between">
+        <div className="lg:col-span-7 bg-[var(--surface-elevated)] rounded-2xl p-3.5 sm:p-3 space-y-3 shadow-[var(--shadow-card)] min-w-0 flex flex-col justify-between">
           <div className="space-y-3">
             <div
               role="tablist"

@@ -673,8 +673,8 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
 
   if (!isStrictAdmin) {
     return (
-      <div className="max-w-lg mx-auto my-12 p-8 glass-surface-strong rounded-3xl text-center space-y-2.5">
-        <div className="w-14 h-14 rounded-2xl bg-[var(--feedback-danger-bg)] text-[var(--feedback-danger-fg)] flex items-center justify-center mx-auto">
+      <div className="max-w-lg mx-auto my-12 p-8 glass-surface-strong rounded-2xl text-center space-y-2.5">
+        <div className="w-10 h-10 rounded-2xl bg-[var(--feedback-danger-bg)] text-[var(--feedback-danger-fg)] flex items-center justify-center mx-auto">
           <Lock className="w-7 h-7" />
         </div>
         <h1 className="font-display text-lg font-bold text-[var(--text-primary)]">
@@ -731,7 +731,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
       )}
 
       {/* Cabeçalho Administrativo */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5 min-w-0">
+      <section className="glass-surface-strong rounded-2xl p-3 sm:p-3.5 space-y-2.5 min-w-0">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 min-w-0">
           <div className="space-y-1 min-w-0 flex-1">
             {!embedded && (
@@ -864,7 +864,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
         </div>
 
         {isStrictAdmin && confirmResetSyncOpen && (
-          <div className="p-4 rounded-2xl bg-[var(--feedback-warning-bg)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="p-3 rounded-2xl bg-[var(--feedback-warning-bg)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="flex items-start gap-2.5 text-xs text-[var(--feedback-warning-fg)] min-w-0">
               <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
               <div className="space-y-0.5">
@@ -922,7 +922,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
 
         {/* KPIs Estruturais e de Consistência */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5">
-          <div className="p-3.5 sm:p-4 rounded-2xl bg-[var(--surface-sunken)] min-w-0 break-words">
+          <div className="p-3.5 sm:p-3 rounded-2xl bg-[var(--surface-sunken)] min-w-0 break-words">
             <span className="text-xs font-medium text-[var(--text-muted)] block">Índice de Saúde</span>
             <span
               className={`font-display text-2xl sm:text-3xl font-bold tabular-nums block mt-0.5 ${
@@ -941,7 +941,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
           <button
             type="button"
             onClick={() => setSeverityFilter(severityFilter === 'critical' ? 'all' : 'critical')}
-            className={`text-left p-3.5 sm:p-4 rounded-2xl cursor-pointer transition-all duration-150 min-w-0 break-words ${
+            className={`text-left p-3.5 sm:p-3 rounded-2xl cursor-pointer transition-all duration-150 min-w-0 break-words ${
               severityFilter === 'critical'
                 ? 'bg-[var(--feedback-danger-bg)] shadow-[var(--shadow-card)]'
                 : 'bg-[var(--surface-sunken)] hover:bg-[var(--surface-hover)]'
@@ -957,7 +957,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
           <button
             type="button"
             onClick={() => setSeverityFilter(severityFilter === 'warning' ? 'all' : 'warning')}
-            className={`text-left p-3.5 sm:p-4 rounded-2xl cursor-pointer transition-all duration-150 min-w-0 break-words ${
+            className={`text-left p-3.5 sm:p-3 rounded-2xl cursor-pointer transition-all duration-150 min-w-0 break-words ${
               severityFilter === 'warning'
                 ? 'bg-[var(--feedback-warning-bg)] shadow-[var(--shadow-card)]'
                 : 'bg-[var(--surface-sunken)] hover:bg-[var(--surface-hover)]'
@@ -973,7 +973,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
           <button
             type="button"
             onClick={() => setSeverityFilter(severityFilter === 'info' ? 'all' : 'info')}
-            className={`text-left p-3.5 sm:p-4 rounded-2xl cursor-pointer transition-all duration-150 min-w-0 break-words ${
+            className={`text-left p-3.5 sm:p-3 rounded-2xl cursor-pointer transition-all duration-150 min-w-0 break-words ${
               severityFilter === 'info'
                 ? 'bg-[var(--feedback-info-bg)] shadow-[var(--shadow-card)]'
                 : 'bg-[var(--surface-sunken)] hover:bg-[var(--surface-hover)]'
@@ -986,7 +986,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
             <span className="text-xs text-[var(--text-muted)] block mt-0.5">Melhorias</span>
           </button>
 
-          <div className="p-3.5 sm:p-4 rounded-2xl bg-[var(--surface-sunken)] min-w-0 break-words">
+          <div className="p-3.5 sm:p-3 rounded-2xl bg-[var(--surface-sunken)] min-w-0 break-words">
             <span className="text-xs font-medium text-[var(--text-muted)] block">Registros Duplicados</span>
             <span className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-primary)] tabular-nums block mt-0.5">
               {structuralAnalysis.duplicateRaCount}
@@ -996,7 +996,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
             </span>
           </div>
 
-          <div className="p-3.5 sm:p-4 rounded-2xl bg-[var(--surface-sunken)] min-w-0 break-words">
+          <div className="p-3.5 sm:p-3 rounded-2xl bg-[var(--surface-sunken)] min-w-0 break-words">
             <span className="text-xs font-medium text-[var(--text-muted)] block">
               Google Sheets / Drive
             </span>
@@ -1014,7 +1014,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
         </div>
 
         {/* Painel Completude Cadastral SED */}
-        <div className="p-4 sm:p-3.5 rounded-3xl bg-[var(--surface-sunken)] space-y-2.5">
+        <div className="p-3 sm:p-3.5 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
             <div className="space-y-1 min-w-0">
               <div className="flex flex-wrap items-center gap-2">
@@ -1108,7 +1108,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
         </div>
 
         {/* Painel de Comparação de Timestamps e Frescor de Cache */}
-        <div className="p-4 sm:p-3.5 rounded-3xl bg-[var(--surface-elevated)] text-[var(--text-primary)] space-y-3.5 shadow-sm">
+        <div className="p-3 sm:p-3.5 rounded-2xl bg-[var(--surface-elevated)] text-[var(--text-primary)] space-y-3.5 shadow-sm">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-xl bg-[var(--feedback-info-bg)] text-[var(--feedback-info-fg)] flex items-center justify-center shrink-0">
@@ -1196,7 +1196,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
       </section>
 
       {/* Filtros e Lista de Apontamentos */}
-      <section className="glass-surface-strong rounded-3xl p-4 sm:p-3.5 space-y-2.5">
+      <section className="glass-surface-strong rounded-2xl p-3 sm:p-3.5 space-y-2.5">
         {/* Categorias */}
         <div className="flex flex-wrap items-center gap-1.5 pb-1 min-w-0">
           {categoryCards.map((cat) => {
@@ -1348,7 +1348,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
             ) : (
               <div className="space-y-2.5">
                 {queueSnapshot.tasks.map((task: SyncQueueTaskItem) => (
-                  <article key={task.taskId} className="p-4 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5">
+                  <article key={task.taskId} className="p-3 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5">
                     <div className="flex items-center justify-between gap-2">
                       <span
                         data-status={
@@ -1394,7 +1394,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
                   </article>
                 ))}
                 {syncSnapshot.queue.map((op) => (
-                  <article key={op.opId} className="p-4 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5">
+                  <article key={op.opId} className="p-3 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5">
                     <div className="flex items-center justify-between gap-2">
                       <span
                         data-status="warning"
@@ -1448,7 +1448,7 @@ export const DiagnosticoBancoDadosScreen: React.FC<DiagnosticoBancoDadosScreenPr
                 return (
                   <article
                     key={issue.id}
-                    className="p-4 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5 flex flex-col justify-between min-w-0 break-words"
+                    className="p-3 rounded-2xl bg-[var(--surface-sunken)] space-y-2.5 flex flex-col justify-between min-w-0 break-words"
                   >
                     <div className="space-y-2 min-w-0">
                       <div className="flex flex-wrap items-center justify-between gap-2">
