@@ -151,7 +151,7 @@ export function getStudentParentInfo(student: Student): StudentParentInfo {
   let mother = '';
   let father = '';
 
-  if (g1Info.shortRoleLabel === 'Mãe' && valid1) {
+  if (g1Info.shortRoleLabel === 'Filiação 1' && valid1) {
     mother = valid1;
   } else if (g1Info.shortRoleLabel === 'Filiação 1' && valid1) {
     father = valid1;
@@ -159,7 +159,7 @@ export function getStudentParentInfo(student: Student): StudentParentInfo {
 
   if (g2Info.shortRoleLabel === 'Filiação 2' && valid2) {
     father = valid2;
-  } else if (g2Info.shortRoleLabel === 'Mãe' && valid2) {
+  } else if (g2Info.shortRoleLabel === 'Filiação 1' && valid2) {
     mother = valid2;
   }
 
@@ -539,10 +539,10 @@ export function groupSchoolFamiliesByGuardians(
 
     for (const m of members) {
       if (m.parentInfo.mother) {
-        addSharedGuardian('Mãe', m.student.filiacao1 || m.parentInfo.mother);
+        addSharedGuardian('Filiação 1', m.student.filiacao1 || m.parentInfo.mother);
       }
       if (m.parentInfo.father) {
-        addSharedGuardian('Pai', m.student.filiacao2 || m.parentInfo.father);
+        addSharedGuardian('Filiação 2', m.student.filiacao2 || m.parentInfo.father);
       }
       if (!m.parentInfo.mother && !m.parentInfo.father && m.parentInfo.guardian) {
         addSharedGuardian('Responsável', m.student.guardianName || m.parentInfo.guardian);
@@ -553,10 +553,10 @@ export function groupSchoolFamiliesByGuardians(
     if (sharedGuardians.length === 0) {
       const first = members[0];
       if (first.parentInfo.mother) {
-        sharedGuardians.push({ roleLabel: 'Mãe', name: first.student.filiacao1 || first.parentInfo.mother });
+        sharedGuardians.push({ roleLabel: 'Filiação 1', name: first.student.filiacao1 || first.parentInfo.mother });
       }
       if (first.parentInfo.father) {
-        sharedGuardians.push({ roleLabel: 'Pai', name: first.student.filiacao2 || first.parentInfo.father });
+        sharedGuardians.push({ roleLabel: 'Filiação 2', name: first.student.filiacao2 || first.parentInfo.father });
       }
     }
 
